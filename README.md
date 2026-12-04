@@ -4,7 +4,9 @@
 
 **[Visit the live website ↗](https://sovereignharness.io/)**
 
-Small public landing page for Sovereign Harness, hosted by GitHub Pages from the main branch root. The [OODA Harness](https://github.com/benohanlon/ooda-harness) is the public, reusable foundation. To set up your own Sovereign Harness, open [sovereign-harness-template](https://github.com/benohanlon/sovereign-harness-template), choose **Use this template** and select **Private**, then add your context, chosen roles and working memory.
+Small public landing page for Sovereign Harness, hosted by GitHub Pages from the main branch root. The [OODA Harness](https://github.com/benohanlon/ooda-harness) is the public, reusable foundation. The public alpha offers two starting points: assemble a [CYOA profile.md](https://hiddenjobs.ai/profile-md/#make-yours), or [try Harry on one company](https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company) in your existing AI. The profile gallery starts with Harry and retains the other role choices.
+
+For continuing use, open [sovereign-harness-template](https://github.com/benohanlon/sovereign-harness-template), choose **Use this template** and select **Private**. Follow the [manual setup guide](https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md), adding your context, chosen roles and working memory. Provider changes still require the relevant files, tools and access to be connected and checked.
 
 The signup button opens Substack’s publication signup form. The reminder links directly to Substack email preferences, where new and existing readers can turn on Sovereign Harness updates. Both automatic section enrolment options were disabled at creation: no existing list copied and no automatic addition of general-publication subscribers. Publication membership and Section email preferences are managed on Substack. The website does not store email addresses or operate its own mailing service. Signing up is not a confirmed alpha-cohort place.
 

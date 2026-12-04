@@ -171,6 +171,48 @@ h1 { font-size: clamp(49px, 6.2vw, 94px); }
   background: var(--orange);
 }
 
+.start-here,
+.continuing-use {
+  padding-block: clamp(32px, 5vw, 56px);
+  scroll-margin-top: 20px;
+  border-bottom: 1px solid var(--muted);
+}
+
+.entry-options {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.entry-option {
+  min-width: 0;
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid var(--muted);
+  background: #092729;
+}
+
+.entry-option h3 {
+  margin: 0;
+  color: var(--mint);
+  font: 700 30px/1.1 Barlow, Impact, sans-serif;
+}
+
+.entry-option p {
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.entry-option .subscribe-cta {
+  max-width: 100%;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 761px) {
+  .entry-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .signup {
   padding-block: clamp(36px, 6vw, 70px);
   display: grid;
