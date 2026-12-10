@@ -559,3 +559,44 @@ footer a { white-space: nowrap; }
 .explore-banner strong { font: 400 clamp(1.35rem, 3vw, 1.8rem)/1.15 Anton, sans-serif; }
 .explore-banner:hover strong, .explore-banner:focus-visible strong { text-decoration: underline; }
 .explore-banner:focus-visible { outline: 3px solid var(--dark); outline-offset: -5px; }
+
+
+/* Mobile parity: retain artwork and routes at a usable reading size. */
+@media (max-width: 640px) {
+  .publication-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    min-height: 44px;
+  }
+  .publication-icon picture { width: 32px; }
+  .publication-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 6px;
+    padding-inline: 12px;
+    font-size: 12px;
+  }
+  .publication-nav a { justify-content: center; text-align: center; }
+  .hero-image { height: clamp(240px, 66vw, 320px); }
+  .eye-caption {
+    font-size: clamp(16px, 4.3vw, 20px);
+    color: #ffbd85;
+    background-image: none;
+    -webkit-text-stroke: 0;
+    filter: none;
+    text-shadow: 0 1px 2px #000;
+  }
+  .profile-packs { --pack-face-width: min(88%, 340px); }
+  .is-wheel .pack-card { align-self: start; }
+  .pack-card p { font-size: 13px; }
+  .publication-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .publication-footer { gap: 8px 20px; }
+  .closing-portrait { width: min(78%, 280px); }
+  .closing-caption { font-size: clamp(1.35rem, 5.6vw, 1.65rem); }
+}

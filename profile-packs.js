@@ -8,6 +8,7 @@ const dial = controls.querySelector(".pack-dial");
 const cards = [...track.children];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wideWheel = matchMedia("(min-width: 1100px)");
+const compactWheel = matchMedia("(max-width: 640px)");
 const pixelsPerDialStep = 34;
 let anglePerCard;
 let position = 0;
@@ -21,6 +22,15 @@ let dialOffset = 0;
 
 // Recycle faces at the far edges of the visible arc.
 function drawWheel() {
+  // Keep controls below the selected card, not the longest role description.
+  if (compactWheel.matches) {
+    const at = index => cards[((index % cards.length) + cards.length) % cards.length];
+    // Reserve both visible neighbours during a turn so longer copy is not clipped.
+    const height = Math.max(at(Math.floor(position)).offsetHeight, at(Math.ceil(position)).offsetHeight);
+    track.style.height = (height + 22) + "px";
+  } else {
+    track.style.removeProperty("height");
+  }
   const half = cards.length / 2;
   cards.forEach((card, index) => {
     const offset = ((index - position + half) % cards.length + cards.length) % cards.length - half;
@@ -148,9 +158,14 @@ track.addEventListener("focusin", event => {
   turnTo(nearest);
 });
 
-track.addEventListener("keydown", handleArrowKey);
+track.addEventListener("keydown", event => {
+  // A focused role link must continue to describe the role that Enter opens.
+  if (event.target === track) handleArrowKey(event);
+});
 
 track.classList.add("is-wheel");
 resizeWheel();
 controls.hidden = false;
-new ResizeObserver(resizeWheel).observe(track);
+const wheelObserver = new ResizeObserver(resizeWheel);
+wheelObserver.observe(track);
+cards.forEach(card => wheelObserver.observe(card));
