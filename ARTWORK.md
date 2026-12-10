@@ -1,0 +1,30 @@
+# Painted website artwork · December 2026
+
+The active website artwork follows the approved painted role-card direction: angular brushwork, ink contours and print grain, indigo/violet shadows, cyan/teal light, coral and warm yellow highlights. The eye and stone angel retain their original subjects and compositions. Card fronts keep their approved frames, functional copy and colour families.
+
+## Current assets
+
+| Use | File | Construction |
+| --- | --- | --- |
+| Hero eye | `assets/eye-painted-december.jpg` | 1774 × 887; painted reinterpretation of the original eye |
+| Closing angel | `assets/angel-painted-december.webp` | 941 × 1672; original statue, keyboard, pose and rain retained |
+| Open Graph / X sharing image | `assets/sovereign-harness-painted-share.jpg` | 1200 × 630; same eye with the existing five-line caption |
+| Masthead animation | `assets/eye-painted-blink.gif` | Native eye icon, matching palette and blinking sequence |
+| Favicon | `icon.svg`, `favicon-blink.js` | Existing vector shape and timing, matching palette |
+| Role gallery | Six `assets/*-front.png` files | Approved v16 painted card exports from OODA Harness |
+
+The Substack settings guide remains an accurate interface demonstration. Earlier artwork files are retained as historical sources and are no longer selected by the page. Social services may cache earlier previews; the new metadata uses a new image filename.
+
+## Production and prompt briefs
+
+The built-in image-generation tool was used for the two illustration edits. Inputs were the original eye/angel images as edit targets and the approved painted Harry illustration as style reference. Native SVG and image export tools assemble the share caption and existing eye icon; they do not regenerate page or card wording.
+
+**Eye prompt:** restyle the existing close-up human eye in angular hand-painted space-opera illustration, expressive ink contours and screenprint texture. Use indigo/violet, cyan/teal, coral/vermilion and luminous yellow. Preserve the horizontal 2:1 composition and a dark pupil at approximately 40.6% across and 46.6% down, with interconnecting constellation/reflection details. Leave the central pupil quiet for the existing HTML caption. No generated lettering, logos, frames or watermarks.
+
+**Angel prompt:** apply the same painted language while retaining the weathered winged stone angel, bowed head, carved robes, keyboard held diagonally across the chest, shoulder strap, hand placement and falling rain. Keep the vertical 9:16 composition with darker upper breathing room. Cyan edge light, indigo/violet shadows and coral/yellow highlights; the keyboard remains a keyboard and the angel remains carved stone. No generated text, logos or frames.
+
+## Verification and preservation
+
+The visible page wording is unchanged. Site structure, form/link destinations, gallery and reduced-motion behaviour are preserved; the CSS edits change colours only. The desktop and 390px mobile hero were inspected in a browser. The share image was inspected directly. The website retains its existing model/provider-independent role links and public alpha description.
+
+The worked example at [benohanlon.md](https://benohanlon.md/#closing-artwork) uses the approved Star Command foil-pack banner with **Open a free profile pack**, linking to [the pack gallery](https://sovereignharness.io/#profile-packs). Its career profile, prompt workflow and own book-based social preview are preserved.

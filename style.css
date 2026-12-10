@@ -23,11 +23,11 @@
 
 :root {
   color-scheme: dark;
-  --dark: #031c1d;
+  --dark: #0b1029;
   --text: #e2ecec;
-  --mint: #b8f4dc;
-  --muted: #5f8d85;
-  --orange: #f17435;
+  --mint: #8de1ed;
+  --muted: #7185aa;
+  --orange: #f79a55;
   font-family: Plex, ui-monospace, monospace;
   background: var(--dark);
   color: var(--text);
@@ -103,7 +103,7 @@ main, footer {
   font: 700 clamp(10px, 1.8vw, 24px)/1.04 Barlow, Impact, sans-serif;
   color: #ff9958;
   -webkit-text-stroke: clamp(0.25px, 0.035vw, 0.55px) rgb(0 0 0 / 65%);
-  filter: drop-shadow(0 0 2px #f1743580) drop-shadow(1px 2px 6px #e0602d5c);
+  filter: drop-shadow(0 0 2px #f79a5580) drop-shadow(1px 2px 6px #e0602d5c);
 }
 
 @supports (background-clip: text) {
@@ -263,7 +263,7 @@ footer {
 footer a { white-space: nowrap; }
 
 .closing-artwork {
-  --shadow-room: #021819;
+  --shadow-room: #090e23;
   padding-bottom: 2rem;
   scroll-margin-top: 26svh;
   background: var(--shadow-room);
@@ -406,7 +406,7 @@ footer a { white-space: nowrap; }
   height: 28px;
   border: 1px solid var(--mint);
   border-radius: 9px / 50%;
-  background-image: linear-gradient(#b8f4dc45, transparent 42%, #031c1daa),
+  background-image: linear-gradient(#8de1ed45, transparent 42%, #0b1029aa),
     repeating-linear-gradient(90deg, #72b5a5 0 1px, #376a61 1px 3px, #123b38 3px 5px);
   background-position: 0 0, var(--dial-offset, 0px) 0;
   background-size: 100% 100%, 5px 100%;

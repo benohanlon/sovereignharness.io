@@ -1,4 +1,4 @@
-[![Sovereign Harness website — a mint and teal eye reflecting a wider world](assets/eye.jpg)](https://sovereignharness.io/)
+[![Sovereign Harness website — a painted cyan and violet eye reflecting a wider world](assets/eye-painted-december.jpg)](https://sovereignharness.io/)
 
 # sovereignharness.io
 
@@ -14,7 +14,7 @@ Edit index.html and style.css, review desktop/mobile layouts and links, then com
 
 The local fonts are unmodified OFL fonts; their licences are bundled in assets. The eye artwork is an AI-generated project asset. Its inclusion here does not publish the private harness or confer official Nous Research / Hermes branding.
 
-Open Graph and large-image social-card metadata point to assets/eye.jpg, the clean, text-free 1774 × 887 eye requested for WhatsApp and Signal sharing. The earlier typographic banner and its editable SVG remain as previous artwork, not the active link preview. Individual services may cache their previews. The responsive page hero remains accessible HTML text over the clean eye artwork.
+Open Graph and X social-card metadata use assets/sovereign-harness-painted-share.jpg: a 1200 × 630 export of the painted eye with the existing caption. The hero uses the text-free painted eye with live HTML lettering. Sharing services may cache older previews. See ARTWORK.md for the current asset map, production brief and verification.
 
 ## Licence
 
@@ -23,3 +23,5 @@ See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.
 ## Card artwork · 10 December 2026
 
 The six gallery PNGs use the approved v16 painted space illustrations from [the OODA card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). The v15 wording, frame geometry and colour families remain intact. The gallery interaction and eye/social-preview artwork are unchanged.
+
+The December painted direction now also covers the hero eye, closing angel, masthead animation and favicon. Page wording, layout and interactions are preserved. Original subjects remain recognisable; earlier artwork is retained as history.
