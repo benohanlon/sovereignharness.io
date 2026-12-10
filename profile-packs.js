@@ -8,7 +8,7 @@ const dial = controls.querySelector(".pack-dial");
 const cards = [...track.children];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wideWheel = matchMedia("(min-width: 1100px)");
-const compactWheel = matchMedia("(max-width: 640px)");
+const compactWheel = matchMedia("(max-width: 1000px)");
 const pixelsPerDialStep = 34;
 let anglePerCard;
 let position = 0;
