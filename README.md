@@ -25,3 +25,7 @@ See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.
 The six gallery PNGs use the approved v16 painted space illustrations from [the OODA card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). The v15 wording, frame geometry and colour families remain intact. The gallery interaction and eye/social-preview artwork are unchanged.
 
 The December painted direction now also covers the hero eye, closing angel, masthead animation and favicon. Page wording, layout and interactions are preserved. Original subjects remain recognisable; earlier artwork is retained as history.
+
+## Publication typography and surfaces · 10 December 2026
+
+Headings and masthead use the same Anton font as The Ecosystem Operator, served locally with its OFL licence. Body copy retains Plex. Navigation remains a simple sans serif. Supporting UI panels, borders and the animated eye tile use the navy palette; artwork subjects and card colour families are preserved.
