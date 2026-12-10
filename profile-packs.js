@@ -15,6 +15,7 @@ let target = 0;
 let radius;
 let animation;
 let cardDrag;
+let suppressCardClick = false;
 let dialDrag;
 let dialOffset = 0;
 
@@ -101,28 +102,50 @@ dial.addEventListener("click", event => {
 dial.addEventListener("keydown", handleArrowKey);
 
 track.addEventListener("pointerdown", event => {
-  if (!event.isPrimary || event.button !== 0 || event.target.closest("a, button, input")) return;
+  if (!event.isPrimary || event.button !== 0 || event.target.closest("button, input")) return;
   cancelAnimationFrame(animation);
-  cardDrag = { startX: event.clientX, startPosition: position };
-  track.setPointerCapture(event.pointerId);
+  suppressCardClick = false;
+  cardDrag = { startX: event.clientX, startPosition: position, pointerId: event.pointerId };
 });
 
 track.addEventListener("dragstart", event => event.preventDefault());
 
 track.addEventListener("pointermove", event => {
-  if (!cardDrag || !track.hasPointerCapture(event.pointerId)) return;
+  if (!cardDrag || cardDrag.pointerId !== event.pointerId) return;
   const distance = cardDrag.startX - event.clientX;
   if (Math.abs(distance) < 5 && !track.classList.contains("is-dragging")) return;
+  if (!track.hasPointerCapture(event.pointerId)) track.setPointerCapture(event.pointerId);
+  cancelAnimationFrame(animation);
+  suppressCardClick = true;
   track.classList.add("is-dragging");
   const pixelsPerCard = radius * anglePerCard * Math.PI / 180;
   position = cardDrag.startPosition + distance / pixelsPerCard;
   drawWheel();
 });
 
-track.addEventListener("lostpointercapture", () => {
+function finishCardDrag() {
+  if (!cardDrag) return;
   cardDrag = undefined;
   track.classList.remove("is-dragging");
   turnTo(Math.round(position));
+}
+
+track.addEventListener("lostpointercapture", finishCardDrag);
+track.addEventListener("pointerup", finishCardDrag);
+track.addEventListener("pointercancel", finishCardDrag);
+track.addEventListener("click", event => {
+  if (!suppressCardClick || event.detail === 0) return;
+  suppressCardClick = false;
+  event.preventDefault();
+  event.stopPropagation();
+}, true);
+
+// A keyboard user must be able to see the card whose link has focus.
+track.addEventListener("focusin", event => {
+  const index = cards.indexOf(event.target.closest(".pack-card"));
+  if (index < 0) return;
+  const nearest = index + Math.round((position - index) / cards.length) * cards.length;
+  turnTo(nearest);
 });
 
 track.addEventListener("keydown", handleArrowKey);
