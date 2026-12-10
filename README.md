@@ -19,3 +19,7 @@ Open Graph and large-image social-card metadata point to assets/eye.jpg, the cle
 ## Licence
 
 See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.
+
+## Card artwork · 10 December 2026
+
+The six gallery PNGs use the approved v16 painted space illustrations from [the OODA card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). The v15 wording, frame geometry and colour families remain intact. The gallery interaction and eye/social-preview artwork are unchanged.
