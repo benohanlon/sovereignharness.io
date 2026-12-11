@@ -290,7 +290,7 @@ footer a { white-space: nowrap; }
 }
 @media (max-width: 640px) {
   .closing-scene { width: min(100%, 20rem); }
-  .closing-scene img { aspect-ratio: 941 / 1672; }
+  .closing-scene img { aspect-ratio: 940 / 1674; }
   .closing-scene::after {
     background:
       linear-gradient(to bottom, var(--dark), transparent 18%, transparent 94%, var(--dark)),
