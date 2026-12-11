@@ -76,42 +76,32 @@ main, footer {
 .hero { padding-top: clamp(18px, 3vw, 36px); }
 
 .eye-banner {
-  --pupil-x: 40.6%;
-  --pupil-y: 46.6%;
   position: relative;
   overflow: hidden;
   margin: 0;
   border: 1px solid var(--muted);
 }
-
-.hero-image {
-  display: block;
-  width: 100%;
-  height: clamp(150px, 34vw, 384px);
-  object-fit: cover;
-  object-position: var(--pupil-x) var(--pupil-y);
-}
-
-.eye-caption {
+.eye-definitions { position: absolute; }
+.eye-scene { display: block; width: 100%; height: auto; }
+.eye-close, .eye-medium { display: none; }
+.pupil-lettering { font: 400 36px Anton, Impact, sans-serif; }
+.eye-description {
   position: absolute;
-  left: var(--pupil-x);
-  top: var(--pupil-y);
-  transform: translate(-50%, -50%);
-  width: max-content;
-  text-align: center;
-  text-transform: uppercase;
-  font: 400 clamp(10px, 1.8vw, 24px)/1.04 Anton, Impact, sans-serif;
-  color: #ff9958;
-  -webkit-text-stroke: clamp(0.25px, 0.035vw, 0.55px) rgb(0 0 0 / 65%);
-  filter: drop-shadow(0 0 2px #f79a5580) drop-shadow(1px 2px 6px #e0602d5c);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
-
-@supports (background-clip: text) {
-  .eye-caption {
-    background-image: linear-gradient(173deg, #ffbd85, #f88b4d 36%, #ffd19c 48%, #fa9754 57%, #ed773b);
-    background-clip: text;
-    color: transparent;
-  }
+@media (max-width: 640px) {
+  .eye-wide { display: none; }
+  .eye-close { display: block; max-height: 440px; }
+}
+@media (min-width: 641px) and (max-width: 1000px) {
+  .eye-wide { display: none; }
+  .eye-medium { display: block; }
 }
 
 .hero-copy {
@@ -578,15 +568,6 @@ footer a { white-space: nowrap; }
     font-size: 12px;
   }
   .publication-nav a { justify-content: center; text-align: center; }
-  .hero-image { height: clamp(240px, 66vw, 320px); }
-  .eye-caption {
-    font-size: clamp(16px, 4.3vw, 20px);
-    color: #ffbd85;
-    background-image: none;
-    -webkit-text-stroke: 0;
-    filter: none;
-    text-shadow: 0 1px 2px #000;
-  }
   .profile-packs { --pack-face-width: min(88%, 340px); }
   .is-wheel .pack-card { align-self: start; }
   .pack-card p { font-size: 13px; }
@@ -639,15 +620,6 @@ footer a { white-space: nowrap; }
 
 /* Bridge phone/tablet reading scale without shrinking at 641px. */
 @media (min-width: 641px) and (max-width: 1000px) {
-  .hero-image { height: max(320px, 34vw); }
-  .eye-caption {
-    font-size: 20px;
-    color: #ffbd85;
-    background-image: none;
-    -webkit-text-stroke: 0;
-    filter: none;
-    text-shadow: 0 1px 2px #000;
-  }
   .profile-packs { --pack-face-width: 340px; }
   .is-wheel .pack-card { align-self: start; }
   .pack-card p { font-size: 13px; }

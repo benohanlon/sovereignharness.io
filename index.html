@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b1029">
 <link rel="canonical" href="https://sovereignharness.io/">
 <link rel="icon" href="icon.svg?v=painted-december" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=type-alignment-december">
+<link rel="stylesheet" href="style.css?v=pupil-contained-december">
 <meta property="og:title" content="Sovereign Harness — own your intelligence">
 <meta property="og:description" content="A personal operating system for working with AI. Try a profile.md or one role in the public alpha, then build from what helps.">
 <meta property="og:type" content="website">
@@ -46,8 +46,29 @@
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="project-intro"><span class="project-name">Sovereign Harness</span><p class="strapline">“The only real test of intelligence is if you get what you want out of life.”</p></div>
   <figure class="eye-banner">
-    <img class="hero-image" src="assets/eye-painted-december.jpg" alt="" width="1774" height="887" fetchpriority="high">
-    <figcaption class="eye-caption">There’s<br>something<br>in you that<br>the world<br>needs</figcaption>
+    <svg class="eye-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <g id="eye-composition">
+          <image href="assets/eye-painted-december.jpg" width="1774" height="887"/>
+          <g class="pupil-lettering" text-anchor="middle" fill="#ffbd85"
+             data-safe-cx="720" data-safe-cy="415" data-safe-rx="130" data-safe-ry="130">
+            <text x="720" y="334">THERE’S</text>
+            <text x="720" y="377">SOMETHING</text>
+            <text x="720" y="420">IN YOU THAT</text>
+            <text x="720" y="463">THE WORLD</text>
+            <text x="720" y="506">NEEDS</text>
+          </g>
+        </g>
+      </defs>
+    </svg>
+    <svg class="eye-scene eye-wide" viewBox="0 80 1774 600" aria-hidden="true" focusable="false">
+      <use href="#eye-composition"/>
+    </svg>
+    <svg class="eye-scene eye-medium" viewBox="100 80 1250 600" aria-hidden="true" focusable="false"><use href="#eye-composition"/></svg>
+    <svg class="eye-scene eye-close" viewBox="410 120 620 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <use href="#eye-composition"/>
+    </svg>
+    <figcaption class="eye-description">There’s something in you that the world needs</figcaption>
   </figure>
   <div class="hero-copy" id="about">
     <h1 id="hero-title">own your intelligence</h1>
