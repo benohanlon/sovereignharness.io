@@ -624,3 +624,21 @@ footer a { white-space: nowrap; }
   .is-wheel .pack-card { align-self: start; }
   .pack-card p { font-size: 13px; }
 }
+
+
+/* Equal preview space: keep long role descriptions from setting card depth. */
+.pack-card .pack-character { min-height: 3.2em; }
+.pack-card .pack-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  height: 8em;
+  overflow: hidden;
+}
+.pack-card .pack-action { min-height: 44px; }
+.pack-action a { display: flex; align-items: center; min-height: 44px; }
+@media (max-width: 374px) {
+  .pack-card h3 { min-height: 3.12em; }
+  .pack-card .pack-character { min-height: 4.8em; }
+}
