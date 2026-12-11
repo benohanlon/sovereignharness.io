@@ -97,7 +97,7 @@ main, footer {
 }
 @media (max-width: 640px) {
   .eye-wide { display: none; }
-  .eye-close { display: block; max-height: 440px; }
+  .eye-close { display: block; }
 }
 @media (min-width: 641px) and (max-width: 1000px) {
   .eye-wide { display: none; }

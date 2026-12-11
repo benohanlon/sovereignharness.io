@@ -28,3 +28,9 @@ The built-in image-generation tool was used for the two illustration edits. Inpu
 The visible page wording is unchanged. Site structure, form/link destinations, gallery and reduced-motion behaviour are preserved; the CSS edits change colours only. The desktop and 390px mobile hero were inspected in a browser. The share image was inspected directly. The website retains its existing model/provider-independent role links and public alpha description.
 
 The worked example at [benohanlon.md](https://benohanlon.md/#closing-artwork) uses the approved Star Command foil-pack banner with **Open a free profile pack**, linking to [the pack gallery](https://sovereignharness.io/#profile-packs). Its career profile, prompt workflow and own book-based social preview are preserved.
+
+## Responsive crop and sharing update · 11 December 2026
+
+This section supersedes the earlier hero-caption/export notes above. The website eye and live Anton lettering share one SVG composition in source-image coordinates. Safe pupil centre is720,415 with an inset130-unit radius. Phone crop is410,221,620,388 (about1.6:1); tablet100,150,1250,580; desktop0,150,1774,580. Crops omit the horizontal texture seams in the original artwork while preserving all lettering. The original illustration remains unchanged.
+
+Open Graph and X now select `assets/sovereign-harness-painted-share-v2.jpg` (1200x630), exported from the matching `assets/sovereign-harness-painted-share-v2.svg`. It uses the same Anton lettering and pupil coordinates, and a seamless landscape crop. The previous share image remains historical. A new filename helps distinguish the release; sharing services can retain cached previews.
