@@ -253,63 +253,24 @@ footer {
 footer a { white-space: nowrap; }
 
 .closing-artwork {
-  --shadow-room: #090e23;
-  padding-bottom: 2rem;
-  scroll-margin-top: 26svh;
-  background: var(--shadow-room);
+  padding: 16px clamp(16px, 3vw, 32px) 24px;
+  background: var(--dark);
 }
-
 .closing-portrait {
-  position: relative;
-  isolation: isolate;
-  width: min(100%, 42rem);
+  width: min(100%, 45rem);
   margin: 0 auto;
-  mask-image: linear-gradient(black 97%, transparent);
 }
-
 .closing-portrait img {
   display: block;
   width: 100%;
   height: auto;
+  mask-image: radial-gradient(ellipse 70% 90% at 50% 50%, black 55%, transparent 100%);
 }
-
-.closing-portrait::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  inset: 0 0 auto;
-  height: 100px;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse 110% 132% at 0 0, var(--dark), transparent 72%),
-    linear-gradient(var(--dark), transparent 20px);
-}
-
-@media (min-width: 43rem) {
-  .closing-artwork {
-    background: linear-gradient(var(--dark), var(--shadow-room) 100px);
-  }
-  .closing-portrait::after {
-    content: "";
-    position: absolute;
-    z-index: 2;
-    inset: 0;
-    pointer-events: none;
-    background: linear-gradient(to right, var(--shadow-room), transparent 6%, transparent 94%, var(--shadow-room));
-    mask-image: linear-gradient(transparent, black 140px);
-  }
-}
-
 .closing-caption {
-  position: absolute;
-  z-index: 3;
-  inset: 62% .5rem auto;
-  margin: 0;
+  margin: 8px 0 0;
   text-align: center;
-  color: #e6f2ed;
-  font: 400 clamp(1.5rem, 6.9vw, 3.1rem)/1.1 UnifrakturMaguntia, Georgia, serif;
-  text-shadow: 0 1px 4px rgb(0 0 0 / .9), 0 0 18px rgb(0 0 0 / .6);
-  text-wrap: balance;
+  color: #adc0d9;
+  font: 400 clamp(1.05rem, 2vw, 1.3rem)/1.35 UnifrakturMaguntia, Georgia, serif;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -578,8 +539,6 @@ footer a { white-space: nowrap; }
     min-height: 44px;
   }
   .publication-footer { gap: 8px 20px; }
-  .closing-portrait { width: min(78%, 280px); }
-  .closing-caption { font-size: clamp(1.35rem, 5.6vw, 1.65rem); }
 }
 
 
