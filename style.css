@@ -253,24 +253,49 @@ footer {
 footer a { white-space: nowrap; }
 
 .closing-artwork {
-  padding: 16px clamp(16px, 3vw, 32px) 24px;
+  padding: 16px 0 24px;
   background: var(--dark);
 }
 .closing-portrait {
-  width: min(100%, 45rem);
-  margin: 0 auto;
+  width: 100%;
+  margin: 0;
 }
-.closing-portrait img {
+.closing-scene {
+  position: relative;
+  display: block;
+  width: min(100%, 70rem);
+  margin-inline: auto;
+}
+.closing-scene img {
   display: block;
   width: 100%;
   height: auto;
-  mask-image: radial-gradient(ellipse 70% 90% at 50% 50%, black 55%, transparent 100%);
+  aspect-ratio: 2 / 1;
+}
+/* Fade only the atmospheric perimeter into the page, not the central figure. */
+.closing-scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, var(--dark), transparent 22%, transparent 88%, var(--dark)),
+    linear-gradient(to right, var(--dark), transparent 20%, transparent 80%, var(--dark));
 }
 .closing-caption {
-  margin: 8px 0 0;
+  margin: 8px 16px 0;
   text-align: center;
   color: #adc0d9;
   font: 400 clamp(1.05rem, 2vw, 1.3rem)/1.35 UnifrakturMaguntia, Georgia, serif;
+}
+@media (max-width: 640px) {
+  .closing-scene { width: min(100%, 20rem); }
+  .closing-scene img { aspect-ratio: 941 / 1672; }
+  .closing-scene::after {
+    background:
+      linear-gradient(to bottom, var(--dark), transparent 18%, transparent 94%, var(--dark)),
+      linear-gradient(to right, var(--dark), transparent 9%, transparent 91%, var(--dark));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
