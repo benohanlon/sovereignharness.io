@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b1029">
 <link rel="canonical" href="https://sovereignharness.io/">
 <link rel="icon" href="icon.svg?v=painted-december" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=responsive-rain-december">
+<link rel="stylesheet" href="style.css?v=full-eye-december">
 <meta property="og:title" content="Sovereign Harness — own your intelligence">
 <meta property="og:description" content="A personal operating system for working with AI. Try a profile.md or one role in the public alpha, then build from what helps.">
 <meta property="og:type" content="website">
@@ -48,9 +48,13 @@
   <figure class="eye-banner">
     <svg class="eye-definitions" width="0" height="0" aria-hidden="true" focusable="false">
       <defs>
+        <linearGradient id="pupil-light" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffe0b4"/>
+          <stop offset="1" stop-color="#f7a35f"/>
+        </linearGradient>
         <g id="eye-composition">
           <image href="assets/eye-painted-december.jpg" width="1774" height="887"/>
-          <g class="pupil-lettering" text-anchor="middle" fill="#ffbd85"
+          <g class="pupil-lettering" text-anchor="middle" fill="url(#pupil-light)"
              data-safe-cx="720" data-safe-cy="415" data-safe-rx="130" data-safe-ry="130">
             <text x="720" y="334">THERE’S</text>
             <text x="720" y="377">SOMETHING</text>
@@ -61,11 +65,7 @@
         </g>
       </defs>
     </svg>
-    <svg class="eye-scene eye-wide" viewBox="0 150 1774 580" aria-hidden="true" focusable="false">
-      <use href="#eye-composition"/>
-    </svg>
-    <svg class="eye-scene eye-medium" viewBox="100 150 1250 580" aria-hidden="true" focusable="false"><use href="#eye-composition"/></svg>
-    <svg class="eye-scene eye-close" viewBox="410 221 620 388" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <svg class="eye-scene" viewBox="0 0 1774 887" aria-hidden="true" focusable="false">
       <use href="#eye-composition"/>
     </svg>
     <figcaption class="eye-description">There’s something in you that the world needs</figcaption>

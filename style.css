@@ -83,7 +83,6 @@ main, footer {
 }
 .eye-definitions { position: absolute; }
 .eye-scene { display: block; width: 100%; height: auto; }
-.eye-close, .eye-medium { display: none; }
 .pupil-lettering { font: 400 36px Anton, Impact, sans-serif; }
 .eye-description {
   position: absolute;
@@ -96,12 +95,20 @@ main, footer {
   white-space: nowrap;
 }
 @media (max-width: 640px) {
-  .eye-wide { display: none; }
-  .eye-close { display: block; }
-}
-@media (min-width: 641px) and (max-width: 1000px) {
-  .eye-wide { display: none; }
-  .eye-medium { display: block; }
+  .eye-description {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 12px 16px 14px;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    text-align: center;
+    color: #ffcf9d;
+    font: 400 clamp(18px, 4.8vw, 24px)/1.25 Anton, Impact, sans-serif;
+    text-wrap: balance;
+  }
 }
 
 .hero-copy {
