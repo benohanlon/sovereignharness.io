@@ -325,7 +325,7 @@ footer a { white-space: nowrap; }
 
 .pack-controls:not([hidden]) {
   display: flex;
-  inline-size: var(--pack-face-width);
+  inline-size: min(100%, 640px);
   align-items: center;
   gap: clamp(8px, 2vw, 12px);
   margin-top: 10px;
@@ -333,8 +333,8 @@ footer a { white-space: nowrap; }
 }
 
 .pack-controls button {
-  flex: 0 0 max(44px, calc(100% / 6));
-  height: 44px;
+  flex: 0 0 clamp(44px, 5vw, 52px);
+  height: 52px;
   display: grid;
   place-items: center;
   border: 1px solid var(--muted);
@@ -370,6 +370,9 @@ footer a { white-space: nowrap; }
 }
 
 .pack-controls .pack-dial {
+  display: block;
+  position: relative;
+  height: 72px;
   flex: 1 1 0;
   min-width: 0;
   padding: 0;
@@ -384,16 +387,22 @@ footer a { white-space: nowrap; }
   cursor: grabbing;
 }
 
-.pack-dial span {
+.pack-dial canvas {
+  display: block;
   width: 100%;
-  height: 28px;
-  border: 1px solid var(--mint);
-  border-radius: 9px / 50%;
-  background-image: linear-gradient(#8de1ed45, transparent 42%, #0b1029aa),
-    repeating-linear-gradient(90deg, #8898bd 0 1px, #46547b 1px 3px, #202c51 3px 5px);
-  background-position: 0 0, var(--dial-offset, 0px) 0;
-  background-size: 100% 100%, 5px 100%;
-  box-shadow: inset 10px 0 9px -5px var(--dark), inset -10px 0 9px -5px var(--dark);
+  height: 100%;
+  pointer-events: none;
+  border-radius: 8px / 16px;
+  box-shadow: 0 5px 10px #02041580;
+}
+
+.pack-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
 }
 
 .pack-viewport {
@@ -438,6 +447,8 @@ footer a { white-space: nowrap; }
 }
 
 .pack-card {
+  display: flex;
+  flex-direction: column;
   scroll-snap-align: start;
   border: 1px solid #45506f;
   background: #151c38;
@@ -471,10 +482,6 @@ footer a { white-space: nowrap; }
   font-size: 12px;
   line-height: 1.6;
   margin: 10px 0 0;
-}
-
-.pack-character strong {
-  color: var(--orange);
 }
 
 @media (max-width: 760px) {
@@ -617,19 +624,11 @@ footer a { white-space: nowrap; }
 }
 
 
-/* Equal preview space: keep long role descriptions from setting card depth. */
-.pack-card .pack-character { min-height: 3.2em; }
-.pack-card .pack-description {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 5;
-  line-clamp: 5;
-  height: 8em;
-  overflow: hidden;
-}
+/* Keep profile links level and allow the text to grow at larger font sizes. */
+.pack-card .pack-description { flex: 1 0 auto; min-height: 4.8em; }
 .pack-card .pack-action { min-height: 44px; }
 .pack-action a { display: flex; align-items: center; min-height: 44px; }
 @media (max-width: 374px) {
   .pack-card h3 { min-height: 3.12em; }
-  .pack-card .pack-character { min-height: 4.8em; }
+  .pack-card .pack-description { min-height: 6.4em; }
 }

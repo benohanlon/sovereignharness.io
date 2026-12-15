@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Welcome to your Sovereign Harness</title>
-<meta name="description" content="Try a CYOA profile.md for your career or give your own AI a role. Start with one useful task in the Sovereign Harness public alpha.">
+<meta name="description" content="Try a recruiter or business development lead in your own AI. Find work, win clients and explore funding with Sovereign Harness.">
 <meta name="theme-color" content="#0b1029">
 <link rel="canonical" href="https://sovereignharness.io/">
 <link rel="icon" href="icon.svg?v=painted-december" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=full-eye-december">
+<link rel="stylesheet" href="style.css?v=lens-15">
 <meta property="og:title" content="Sovereign Harness — own your intelligence">
-<meta property="og:description" content="A personal operating system for working with AI. Try a profile.md or one role in the public alpha, then build from what helps.">
+<meta property="og:description" content="Open a free profile pack. Put a recruiter or business development lead to work in your own AI to find work, win clients or explore funding.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sovereignharness.io/">
 <meta property="og:image" content="https://sovereignharness.io/assets/sovereign-harness-painted-share-v2.jpg">
@@ -21,9 +21,11 @@
 <meta property="og:image:alt" content="A vividly painted cyan and violet eye with warm gold text reading ‘There’s something in you that the world needs’.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sovereign Harness — own your intelligence">
-<meta name="twitter:description" content="A personal operating system for working with AI. Try a profile.md or one role in the public alpha, then build from what helps.">
+<meta name="twitter:description" content="Open a free profile pack. Put a recruiter or business development lead to work in your own AI to find work, win clients or explore funding.">
 <meta name="twitter:image" content="https://sovereignharness.io/assets/sovereign-harness-painted-share-v2.jpg">
 <meta name="twitter:image:alt" content="A vividly painted cyan and violet eye with warm gold text reading ‘There’s something in you that the world needs’.">
+<link rel="stylesheet" href="alpha.css?v=lens-15b">
+  <script defer src="briefs.js"></script>
   <script defer src="./site-analytics.js?v=preferences" data-host="https://eu.i.posthog.com" data-project-token="phc_rDC3J9fGyjyBHxvzpJYHQipPFVGa6qtL6Fc8bPKdzdQQ"></script>
 </head>
 <body>
@@ -37,7 +39,7 @@
     <a href="https://ecosystemoperator.substack.com/">Home</a>
     <a href="https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series">Sovereign Series</a>
     <a href="#page-top" aria-current="page">Sovereign Harness</a>
-    <a href="#start-here">Start here</a>
+    <a href="#profile-packs">Profile packs</a>
     <a href="https://ecosystemoperator.substack.com/archive">Archive</a>
     <a href="https://ecosystemoperator.substack.com/about">About</a>
   </nav>
@@ -72,109 +74,159 @@
   </figure>
   <div class="hero-copy" id="about">
     <h1 id="hero-title">own your intelligence</h1>
-    <p class="summary">Sovereign Harness is a personal operating system for working with AI. You set the aims and direct the work. Open roles and methods connect to private context and experience you control, so your AI can build on what you’ve learned. Start with one useful task in this public alpha. A continuing team, agentic swarms and fleet management are the wider system I’m developing.</p>
-    <ul class="benefits">
-      <li>Give your AI a useful role</li>
-      <li>Keep your methods and working memory</li>
-      <li>Choose the models you work with</li>
-    </ul>
+    <p class="summary">Put a recruiter or business development lead to work in the AI you already use. Find work, win clients or explore funding for your project.</p>
+    <div class="start-links"><a class="subscribe-cta main-link" href="#profile-packs">Open a free profile pack ↓</a><a href="#profile-md">Create your own profile.md ↓</a></div>
+    <small>Free alpha · Nothing to install for your first task</small>
   </div>
 </section>
-<section class="start-here" id="start-here" aria-labelledby="start-title">
-  <h2 id="start-title">Start with something useful</h2>
-  <p class="summary">These are free alpha tools to test. Choose the task that matters to you. A website or a full harness installation can come later.</p>
-  <div class="entry-options">
-    <article class="entry-option">
-      <h3>Create your own CYOA profile.md</h3>
-      <p>Give a prospective employer, recruiter or client a way to ask their own AI about your work. Bring your CV and one work sample. The kit helps you assemble a Markdown profile, check its claims and share it with supporting evidence.</p>
-      <a class="subscribe-cta" href="https://hiddenjobs.ai/profile-md/#make-yours">Create my profile.md ↗</a>
-      <p><a href="https://benohanlon.md/">Explore Ben’s worked example</a></p>
-    </article>
-    <article class="entry-option">
-      <h3>Give your own AI a role</h3>
-      <p>Choose a profile for recruitment, business development, research, project coordination, client delivery or harness engineering. Open it on GitHub to see its working methods and setup routes. You can start with one task before assembling a continuing team.</p>
-      <a class="subscribe-cta" href="#profile-packs">Choose a role ↗</a>
-      <p>For a first job-search test, <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company">try the recruiter on one company</a>.</p>
-    </article>
-  </div>
-</section>
+<div id="start-here"></div>
 <section class="profile-packs" id="profile-packs" aria-labelledby="packs-title">
-  <div class="packs-heading">
-    <h2 id="packs-title">Profile packs</h2>
-    <p class="summary">Pick a role for the work you want to test. Each public role profile is grounded in John Boyd’s OODA loop. For continuing use, a private sovereign sleeve connects it to your goals, knowledge and ways of working. You control what goes in your sleeve and what you share.</p>
+  <div class="pair pack-intro">
+    <div><h2 id="packs-title">Hire your AI team</h2>
+    <p class="question">Who would you hire tomorrow if you could afford to?</p>
+    <p>Choose a task and paste its prompt into your AI. If it can’t open the role profile, paste the text from GitHub. Share only what you’re comfortable putting in the chat.</p></div>
+    <a href="#assignments"><img width="1800" height="900" src="assets/star-command-build-your-ai-team.png" alt="Star Command. Open a free profile pack for your AI team. Try it in Hermes, ChatGPT, Claude or Gemini."></a>
   </div>
-  <p>Tap a card to open its role profile on GitHub. For installation, follow the <a href="https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md">setup guide for Codex or Hermes</a>, or <a href="https://github.com/benohanlon/ooda-harness/blob/main/docs/bootstrap.md#copy-into-chat">give your AI the setup instruction</a>. Setup connects the shared foundation, your chosen roles and your private context.</p>
-  <div class="pack-viewport">
+  <div class="tasks" id="assignments">
+<article class="task">
+  <h3>Find work</h3>
+  <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company">Harry · Recruiter ↗</a>
+  <p><b>Bring</b> your CV, the work you want and one company.</p>
+  <details><summary>Read prompt</summary><p class="prompt" tabindex="0">Use Harry’s recruiter profile for one task in this chat. Skip installation and setup.
+https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md
+
+Ask me for my CV, the work I want and the name of one company. If you can’t open the profile or search current sources, ask me to paste the material you need.
+
+Investigate this company’s recent announcements, investments and hiring activity. Where might my experience help them achieve something they’ve committed to? Show me the evidence, challenge my assumptions and identify who I should speak to. Cite your sources. Separate facts from assumptions and keep any outreach as a draft.</p></details>
+  <button type="button" class="subscribe-cta copy" aria-label="Copy prompt to find work" hidden>Copy prompt</button>
+  <span class="response" role="status"></span>
+</article>
+<article class="task">
+  <h3>Win clients</h3>
+  <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md">Blake · Business development&nbsp;↗</a>
+  <p><b>Bring</b> an example of a problem you’ve solved for a client.</p>
+  <details><summary>Read prompt</summary><p class="prompt" tabindex="0">Use Blake’s business development profile for one task in this chat. Skip installation and setup.
+https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
+
+Ask me about a problem I’ve solved for a client and the result. If you can’t open the profile or search current sources, ask me to paste the material you need.
+
+Find five organisations showing signs of having this problem today. What’s the commercial cost of leaving it unsolved? Who’s responsible for solving it? Rank the opportunities and explain your reasoning. Cite your sources. Separate facts from assumptions and keep any outreach as a draft.</p></details>
+  <button type="button" class="subscribe-cta copy" aria-label="Copy prompt to win clients" hidden>Copy prompt</button>
+  <span class="response" role="status"></span>
+</article>
+<article class="task">
+  <h3>Find funding</h3>
+  <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md">Blake · Business development&nbsp;↗</a>
+  <p><b>Bring</b> a project brief naming who benefits and how much you need.</p>
+  <details><summary>Read prompt</summary><p class="prompt" tabindex="0">Use Blake’s business development profile for one task in this chat. Skip installation and setup.
+https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
+
+Ask me what I’m building, who benefits, where I’m based, what type of applicant I am and how much funding I need. If you can’t open the profile or search current sources, ask me to paste the material you need.
+
+Find open funding calls that fit this project. Check the deadlines and eligibility criteria against the funders’ published guidance. Which applications would you prioritise, which would you rule out and why? Cite your sources. Separate facts from assumptions and keep any outreach as a draft.</p></details>
+  <button type="button" class="subscribe-cta copy" aria-label="Copy prompt to find funding" hidden>Copy prompt</button>
+  <span class="response" role="status"></span>
+</article>
+  </div>
+  <p class="deck-intro">Explore all six roles. Select a card to read the full profile on GitHub.</p>
+  <div class="pack-viewport" id="role-cards">
     <ul class="pack-track" id="pack-track" tabindex="0" aria-label="Profile packs">
       <li class="pack-card">
         <h3>Work the hidden job market</h3>
-        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company" aria-label="Open the client-led recruiter profile on GitHub"><img src="assets/harry-front.png" alt="HARRY — RECRUITER. UNDERSTAND THE PROBLEMS THEY WANT TO SOLVE. CONNECT YOUR WORK TO THEIR DESIRED OUTCOMES." width="1500" height="2100" loading="lazy"></a>
-        <p class="pack-character"><strong>Harry Da Souza</strong> · Client-Side Search Consultant</p>
-        <p class="pack-description">Explore senior opportunities while mandates are taking shape. Assess what an organisation needs, your fit and a credible route into a conversation.</p>
-        <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md">Get this profile on GitHub</a></p>
+        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company" aria-label="Open Harry Da Souza’s client-led recruiter profile on GitHub"><img src="assets/harry-front.png" alt="HARRY — RECRUITER. UNDERSTAND THE PROBLEMS THEY WANT TO SOLVE. CONNECT YOUR WORK TO THEIR DESIRED OUTCOMES." width="1500" height="2100" loading="lazy"></a>
+        <p class="pack-description">Investigate a company and find evidence of work you could do before a vacancy appears.</p>
+        <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company">Get this profile on GitHub</a></p>
       </li>
+
       <li class="pack-card">
-        <h3>Maximise freedom of action</h3>
-        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md" aria-label="Open the chief of staff profile on GitHub"><img src="assets/baldwin-front.png" alt="BALDWIN — CHIEF OF STAFF. METACOGNITION. AGENTIC TEAM &amp; FLEET MANAGEMENT." width="1500" height="2100" loading="lazy"></a>
-        <p class="pack-character"><strong>Baldwin</strong> · Chief of Staff</p>
-        <p class="pack-description">Your interface to the agentic team you assemble from profile packs, with situational awareness across the team and fleet management for its subagents.</p>
-        <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md">Get this profile on GitHub</a></p>
-      </li>
-      <li class="pack-card">
-        <h3>Winners put up the numbers</h3>
-        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md" aria-label="Open the business development profile on GitHub"><img src="assets/blake-front.png" alt="BLAKE — BUSINESS DEVELOPMENT. WINNERS PUT UP THE NUMBERS. RELATIONAL CAPITAL." width="1500" height="2100" loading="lazy"></a>
-        <p class="pack-character"><strong>Blake</strong> · Head of Business Development</p>
-        <p class="pack-description">Win more client work. Find qualified leads, shape offers and see which outreach turns into paid engagements.</p>
+        <h3>Win clients and find funding</h3>
+        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md" aria-label="Open Blake’s business development profile on GitHub"><img src="assets/blake-front.png" alt="BLAKE — BUSINESS DEVELOPMENT. WINNERS PUT UP THE NUMBERS. RELATIONAL CAPITAL." width="1500" height="2100" loading="lazy"></a>
+        <p class="pack-description">Find prospective clients, shape offers and check whether a funding call fits your project.</p>
         <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md">Get this profile on GitHub</a></p>
       </li>
+
       <li class="pack-card">
-        <h3>Operate in other people’s OODA</h3>
-        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md" aria-label="Open the research lead profile on GitHub"><img src="assets/bateson-front.png" alt="BATESON — RESEARCH LEAD. THEORY OF MIND &amp; WORLD MODELLING. OPERATING ACROSS DECISION CYCLES." width="1500" height="2100" loading="lazy"></a>
-        <p class="pack-character"><strong>Bateson</strong> · Research Lead</p>
-        <p class="pack-description">Bateson turns research into intelligence about what people see, value and can do. What pattern gives this situation its meaning for the people in it, and what keeps that pattern going? His ecology of mind traces how our actions reinforce or change learned expectations. In Boyd’s OODA, reading others’ orientation lets you anticipate their choices and shape what they face next to gain the initiative.</p>
+        <h3>Maximise freedom of action</h3>
+        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md" aria-label="Open Baldwin’s chief of staff profile on GitHub"><img src="assets/baldwin-front.png" alt="BALDWIN — CHIEF OF STAFF. METACOGNITION. AGENTIC TEAM &amp; FLEET MANAGEMENT." width="1500" height="2100" loading="lazy"></a>
+        <p class="pack-description">Set priorities and coordinate your team. See where each role needs a decision from you.</p>
+        <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md">Get this profile on GitHub</a></p>
+      </li>
+
+      <li class="pack-card">
+        <h3>Understand how people decide</h3>
+        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md" aria-label="Open Bateson’s research lead profile on GitHub"><img src="assets/bateson-front.png" alt="BATESON — RESEARCH LEAD. THEORY OF MIND &amp; WORLD MODELLING. OPERATING ACROSS DECISION CYCLES." width="1500" height="2100" loading="lazy"></a>
+        <p class="pack-description">Test your assumptions about what people want and how they reach decisions.</p>
         <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md">Get this profile on GitHub</a></p>
       </li>
+
       <li class="pack-card">
         <h3>Build tools, not rules</h3>
-        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md" aria-label="Open the harness engineering profile on GitHub"><img src="assets/odysseus-front.png" alt="ODYSSEUS — HARNESS ENGINEERING. MAXIMISING FREEDOM OF ACTION. PROTECT THE MEANS OF COGNITION." width="1500" height="2100" loading="lazy"></a>
-        <p class="pack-character"><strong>Odysseus</strong> · Head of Harness Engineering</p>
-        <p class="pack-description">Turn recurring work into tools your agents can run, so you spend less time explaining the same steps. Reuse what already works.</p>
+        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md" aria-label="Open Odysseus’s harness engineering profile on GitHub"><img src="assets/odysseus-front.png" alt="ODYSSEUS — HARNESS ENGINEERING. MAXIMISING FREEDOM OF ACTION. PROTECT THE MEANS OF COGNITION." width="1500" height="2100" loading="lazy"></a>
+        <p class="pack-description">Turn recurring work into tools your agents can reuse.</p>
         <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md">Get this profile on GitHub</a></p>
       </li>
+
       <li class="pack-card">
         <h3>Maximise client success</h3>
-        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md" aria-label="Open the client account lead profile on GitHub"><img src="assets/faceless-man-front.png" alt="FACELESS MAN — CLIENT ACCOUNT LEAD. NUMBERS BEFORE STRATEGY. INTERFACE FOR IMPACT." width="1500" height="2100" loading="lazy"></a>
-        <p class="pack-character"><strong>Faceless Men</strong> · Client Account Leads</p>
-        <p class="pack-description">Like the Faceless Men of Braavos, each lead adapts to the assignment. <strong>Numbers before strategy</strong> means agreeing a few measures of client success. As an <strong>interface for impact</strong>, the lead works with each team on its own terms to deliver the outcomes the client values.</p>
+        <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md" aria-label="Open Faceless Man’s client account lead profile on GitHub"><img src="assets/faceless-man-front.png" alt="FACELESS MAN — CLIENT ACCOUNT LEAD. NUMBERS BEFORE STRATEGY. INTERFACE FOR IMPACT." width="1500" height="2100" loading="lazy"></a>
+        <p class="pack-description">Agree what success looks like with each client and track what changes.</p>
         <p class="pack-action"><a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md">Get this profile on GitHub</a></p>
       </li>
     </ul>
   </div>
   <div class="pack-controls" role="group" aria-label="Browse profile packs" hidden>
     <button type="button" data-pack-direction="-1" aria-controls="pack-track" aria-label="Previous profile pack"><span aria-hidden="true"></span></button>
-    <button class="pack-dial" type="button" aria-label="Turn profile pack dial" aria-description="Drag left or right, or use the arrow keys." aria-controls="pack-track"><span aria-hidden="true"></span></button>
+    <button class="pack-dial" type="button" aria-label="Turn profile pack dial" aria-description="Drag, scroll or use the arrow keys to select a profile." aria-controls="pack-track"><canvas aria-hidden="true"></canvas></button>
     <button type="button" data-pack-direction="1" aria-controls="pack-track" aria-label="Next profile pack"><span aria-hidden="true"></span></button>
+    <span class="pack-status" role="status"></span>
   </div>
 </section>
-<section class="continuing-use" aria-labelledby="continuing-title">
-  <h2 id="continuing-title">Build on what works</h2>
-  <p><a href="https://github.com/benohanlon/ooda-harness">Explore the public OODA Harness repository</a></p>
-  <p class="summary">For continuing use, follow the <a href="https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md">manual setup guide for Codex or Hermes</a>. Connect the shared harness, your chosen roles and your private goals and working records. Reuse your existing private home, or create one from <a href="https://github.com/benohanlon/sovereign-harness-template">sovereign-harness-template</a>. Add further roles when the work needs them.</p>
-  <p class="summary">The aim is to use whichever models we want, when we want, retaining our knowledge, methods, workflows and memory. A new provider still needs the relevant files, tools and access connected and checked. Share better methods with the open foundation while keeping your personal and client context private.</p>
+<section class="chapter pair kit" id="profile-md" aria-labelledby="kit-title">
+  <a href="https://hiddenjobs.ai/profile-md/"><img width="1536" height="1024" loading="lazy" src="assets/profile-kit-parcel-desk.png" alt="Open the self-assembly kit for your own Choose Your Own Adventure profile."></a>
+  <div><h2 id="kit-title">Make the work you’ve done work for you</h2>
+  <p>Your AI can help you find people with a problem you’ve solved. How can they discover what you could do for them?</p>
+  <p>Share a profile.md alongside your CV or pitch. Employers, clients and funders can ask their own AI about your work and follow the evidence that matters to them.</p>
+  <p>Bring your CV and one work sample to the free kit. Check the facts before sharing.</p>
+    <p><a href="https://benohanlon.md/">Explore a worked example ↗</a></p>
+  <div class="actions"><a class="subscribe-cta" href="https://hiddenjobs.ai/profile-md/#make-yours">Create your own profile.md</a>
+  <a href="https://hermesagent.com/marketplace/cyoa-profile"><img width="214" height="44" src="assets/hermes-214x44-2x.png" alt="CYOA Profile skill available on Hermes Marketplace"></a></div>
+  </div>
 </section>
-<a class="explore-banner" id="explore" href="https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md">
-  <strong>Get started on GitHub <span aria-hidden="true">↗</span></strong>
-  <span>Set up the shared harness and connect your chosen roles.</span>
-</a>
+<section class="chapter pair stack" id="stack" aria-labelledby="stack-title">
+  <h2 id="stack-title">Own your intelligence stack</h2>
+  <div><p class="question">If your favourite model disappeared tomorrow, what would you have to teach its replacement?</p>
+  <p>A harness connects an AI model to your instructions, memory, skills and tools. You decide what it can access and what it can do.</p>
+  <p>Keep your methods and records somewhere you control. Switch between compatible models and switch back without rebuilding your team. When you change providers, reconnect your files and tools and check access.</p>
+  <p>Keep the interface you like where it supports your tools. For ongoing work, connect a shared role to your private records.</p>
+    <p>For example, you can use one model to agree your funding criteria and another to check new calls against them.</p>
+  <a class="subscribe-cta" id="explore" href="https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md">Set up a role with Codex or Hermes ↗</a>
+  <details><summary>More ways to get started</summary><p>Give your AI the <a href="https://github.com/benohanlon/ooda-harness/blob/main/docs/bootstrap.md#copy-into-chat">setup instruction</a>. Connect existing private records or start with the <a href="https://github.com/benohanlon/sovereign-harness-template">private harness template</a>.</p></details></div>
+</section>
+<section class="chapter pair freedom" id="freedom" aria-labelledby="freedom-title">
+  <div><h2 id="freedom-title">Maximise your freedom of action</h2>
+  <p>An employer writes a job description. A client sends you a brief. A funder tells you what they’re prepared to back.</p>
+  <p class="question">What happens when you write the brief?</p>
+  <p>Suppose you want to build an open tool that anyone can use. A company could hire you to build it, clients could pay you to put it to work, or a foundation could fund its development. Which would let you do the work on your terms?</p>
+    <p>Ask your team to help you put a working example in front of someone who stands to benefit. What did they see that you missed?</p>
+  <a href="https://ecosystemoperator.substack.com/p/survival-of-the-sovereign-series">Read Survival of the Sovereign ↗</a></div>
+  <a href="https://ecosystemoperator.substack.com/p/inside-my-ooda-a-bespoke-ai-harness"><img width="1536" height="1024" loading="lazy" src="assets/human-ooda-december-2026-v1.png" alt="Inside my OODA. Observe, orient, decide and act.">Inside my OODA ↗</a>
+</section>
+<section class="chapter pair" id="collective" aria-labelledby="collective-title">
+  <h2 id="collective-title">Develop our collective intelligence</h2>
+  <div><p>If a funding requirement caught you out, what question would have uncovered it sooner?</p>
+  <p>Suggest the question for <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md">Blake’s shared role</a>. Keep your application and working notes private. Someone checking another funder’s criteria might spot an exception and send back a better question.</p>
+    <p>You can use their question on your next funding call.</p>
+  <a href="https://github.com/benohanlon/ooda-harness">Explore the open OODA Harness ↗</a></div>
+</section>
 <section class="signup" id="updates" aria-labelledby="signup-title">
   <div>
-    <h2 id="signup-title">Get alpha updates</h2>
-    <p>Try an entry point above and tell me what helped or where you got stuck. I’ll share testing updates through my free Substack, <i>The Ecosystem Operator</i>.</p>
+    <h2 id="signup-title">Help test Sovereign Harness</h2>
+    <p>What did you try, and what did it help you decide? <a href="https://substack.com/chat/group/f8494bd8-2615-4f05-a1e9-f365edd97e60">Join the AI Builders Chat ↗</a></p>
     <p><a href="https://github.com/benohanlon/profile-md-template/discussions">Discuss your profile.md</a> · <a href="https://github.com/benohanlon/ooda-harness/issues">Give harness feedback</a></p>
   </div>
   <div class="signup-box">
-    <a class="subscribe-cta" data-site-event="substack_signup_click" href="https://ecosystemoperator.substack.com/embed">SUBSCRIBE FREE ON SUBSTACK ↗</a>
-    <p class="signup-reminder"><strong>Important</strong><br>After subscribing, open <a data-site-event="substack_updates_preferences_click" href="https://ecosystemoperator.substack.com/account#notifications">Substack notifications</a> and turn on the middle switch labelled <b>Sovereign Harness</b>.</p>
+    <a class="subscribe-cta" data-site-event="substack_signup_click" href="https://ecosystemoperator.substack.com/embed">Get alpha updates ↗</a>
+    <p class="signup-reminder"><strong>Important</strong><br>After subscribing, open <a data-site-event="substack_updates_preferences_click" href="https://ecosystemoperator.substack.com/account#notifications">Substack notifications</a> and turn on the switch labelled <b>Sovereign Harness</b>.</p>
     <img class="signup-guide" src="assets/substack-updates.png?v=b4bda8c" data-animation="assets/substack-updates.gif?v=e071088" width="600" height="280" loading="lazy" alt="In Substack Notifications, turn on the middle switch labelled Sovereign Harness.">
   </div>
 </section>
@@ -195,7 +247,7 @@
     <figcaption class="closing-caption">The war is spiritual</figcaption>
   </figure>
 </div>
-<script src="profile-packs.js?v=type-alignment-december" defer></script>
+<script src="profile-packs.js?v=lens-15b" defer></script>
 <script src="favicon-blink.js?v=painted-december" defer></script>
 <script>
   const signupGuide = document.querySelector('.signup-guide');
