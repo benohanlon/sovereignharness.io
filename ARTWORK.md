@@ -38,3 +38,7 @@ Open Graph and X now select `assets/sovereign-harness-painted-share-v2.jpg` (120
 ## Star Command wrapper · 15 December 2026
 
 The profile-pack banner now uses the accepted painted retro space-age wrapper: monumental planet, coordinated scanning ships and compact crew beneath the red-orange title. Only the wrapper field changes. The existing card faces, sleeves, compatibility marks, copy and right-side pixels are preserved. The hero eye, angel, role gallery and their social previews are unchanged. The reusable master and complete download are maintained in [the card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). See artwork-verification.json for hashes and preservation bounds.
+
+## Pack colour integration · 15 December 2026
+
+Revision 09 strengthens violet shadows, cyan scanning light and coral paint while preserving the fleet composition and lettering hierarchy. The native banner now uses the exact page navy (#0b1029), removing its dark rectangular ground. Card and compatibility image sources, copy and positions are unchanged. The angel artwork and caption are unchanged; a separate placement proof is advisory.
