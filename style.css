@@ -252,14 +252,14 @@ footer a { white-space: nowrap; }
   background: var(--dark);
 }
 .closing-portrait {
-  width: 100%;
-  margin: 0;
+  position: relative;
+  width: min(100%, 70rem);
+  margin: 0 auto;
 }
 .closing-scene {
   position: relative;
   display: block;
-  width: min(100%, 70rem);
-  margin-inline: auto;
+  width: 100%;
 }
 .closing-scene img {
   display: block;
@@ -277,15 +277,24 @@ footer a { white-space: nowrap; }
     linear-gradient(to bottom, var(--dark), transparent 22%, transparent 88%, var(--dark)),
     linear-gradient(to right, var(--dark), transparent 20%, transparent 80%, var(--dark));
 }
+/* Live text sits on the lower robe, clear of the face, hands and keyboard. */
 .closing-caption {
-  margin: 8px 16px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
   text-align: center;
-  color: #adc0d9;
-  font: 400 clamp(1.05rem, 2vw, 1.3rem)/1.35 UnifrakturMaguntia, Georgia, serif;
+  white-space: nowrap;
+  color: #e7ddc7;
+  font: 400 clamp(1.5rem, 3vw, 2.25rem)/1.15 UnifrakturMaguntia, Georgia, serif;
+  text-shadow: 0 2px 12px #060a1c, 0 1px 2px #060a1c;
 }
 @media (max-width: 640px) {
-  .closing-scene { width: min(100%, 20rem); }
+  .closing-portrait { width: min(100%, 20rem); }
   .closing-scene img { aspect-ratio: 940 / 1674; }
+  .closing-caption { bottom: 3%; font-size: 1.5rem; }
   .closing-scene::after {
     background:
       linear-gradient(to bottom, var(--dark), transparent 18%, transparent 94%, var(--dark)),

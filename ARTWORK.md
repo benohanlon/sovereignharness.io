@@ -7,7 +7,7 @@ The active website artwork follows the approved painted role-card direction: ang
 | Use | File | Construction |
 | --- | --- | --- |
 | Hero eye | `assets/eye-painted-december.jpg` | 1774 × 887; painted reinterpretation of the original eye |
-| Closing angel | `assets/angel-painted-december.webp` | 941 × 1672; original statue, keyboard, pose and rain retained |
+| Closing angel | `assets/angel-rain-wide-v2.webp`, `assets/angel-rain-portrait-v2.webp` | 1774 × 887 desktop and 940 × 1674 portrait; original accepted artwork retained, with a live blackletter inscription |
 | Open Graph / X sharing image | `assets/sovereign-harness-painted-share.jpg` | 1200 × 630; same eye with the existing five-line caption |
 | Masthead animation | `assets/eye-painted-blink.gif` | Native eye icon, matching palette and blinking sequence |
 | Favicon | `icon.svg`, `favicon-blink.js` | Existing vector shape and timing, matching palette |
@@ -42,3 +42,7 @@ The profile-pack banner now uses the accepted painted retro space-age wrapper: m
 ## Pack colour integration · 15 December 2026
 
 Revision 09 strengthens violet shadows, cyan scanning light and coral paint while preserving the fleet composition and lettering hierarchy. The native banner now uses the exact page navy (#0b1029), removing its dark rectangular ground. Card and compatibility image sources, copy and positions are unchanged. The angel artwork and caption are unchanged; a separate placement proof is advisory.
+
+## Angel inscription · 15 December 2026
+
+The accepted phrase “The war is spiritual” is now centred on the figure’s vertical axis, across the lower robe below the hands and keyboard. It remains a semantic HTML figcaption, using the existing UnifrakturMaguntia font. Desktop: warm ivory (#e7ddc7), 24–36 px, 4% above the artwork’s lower edge. Mobile: 24 px, 3% above the lower edge in the existing 320 px portrait. A subtle navy shadow supports contrast. The existing responsive artwork files, crops, atmospheric fade, exact phrase and other images remain unchanged. `artwork-verification.json` records the responsive source hashes and placement.

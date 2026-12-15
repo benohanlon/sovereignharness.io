@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "visible_copy_preserved": true,
   "hero": "assets/eye-painted-december.jpg",
-  "closing": "assets/angel-painted-december.webp",
+  "closing": "assets/angel-rain-wide-v2.webp",
   "share": "assets/sovereign-harness-painted-share.jpg",
   "cards": {
     "edition": "2026-12-v17-sleeved",
@@ -27,5 +27,29 @@
     "cards_copy_platform_marks": "Same embedded image sources and native wording; original geometry retained",
     "canonical_source": "benohanlon/ooda-harness/brand/agent-cards",
     "background": "#0b1029"
+  },
+  "closing_portrait": "assets/angel-rain-portrait-v2.webp",
+  "closing_inscription": {
+    "date": "2026-12-15",
+    "revision": "angel-inscription-20261215",
+    "text": "The war is spiritual",
+    "method": "Live semantic HTML figcaption; existing artwork and font unchanged",
+    "alignment": "centred on figure axis, lower robe below hands and keyboard",
+    "colour": "#e7ddc7",
+    "desktop": {
+      "font_px": "clamp(24, 3vw, 36)",
+      "bottom": "4%",
+      "artwork_max_width": 1120
+    },
+    "mobile": {
+      "font_px": 24,
+      "bottom": "3%",
+      "artwork_max_width": 320
+    },
+    "source_sha256": {
+      "assets/angel-rain-wide-v2.webp": "9dfcd4e0f0f5a5b61f24835203f924d79ea8ee1e63f91ad551df352d7c630320",
+      "assets/angel-rain-portrait-v2.webp": "0b1fc304d3b37c8f571d57db884953fb49018713b1ec0ffe451d8251de0395c8",
+      "assets/UnifrakturMaguntia-Book.ttf": "d64afc0547059dd2e4a78da48bda0aba0a9901be58c7f8c201a8b2b6b4492cc8"
+    }
   }
 }
