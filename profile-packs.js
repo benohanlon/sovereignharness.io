@@ -29,8 +29,7 @@ const indexOfMark = mark => ((mark % cards.length) + cards.length) % cards.lengt
 
 // Project the scale and grip onto the same cylinder. The light and index stay still.
 function drawDial() {
-  const r = dialRadius;
-  if (!r) return;
+  const r = 256; // Fixed 512 × 72 drawing coordinates at every screen density.
   const x = mark => r + r * Math.sin((mark - position) * anglePerMark);
   const metal = ink.createLinearGradient(0, 0, 0, 72);
   for (const [stop, colour] of [
@@ -42,18 +41,18 @@ function drawDial() {
   ink.fillRect(0, 0, 2*r, 72);
 
   const start = Math.ceil((position - 3) * 10);
-  ink.font = "bold 15px monospace";
+  ink.font = "bold 23px Plex, monospace";
   ink.textAlign = "center";
   for (let i = start; i < start + 60; i++) {
     const mark = i / 10;
     const major = i % 10 === 0;
-    const height = major ? 10 : i % 5 === 0 ? 7 : 4;
+    const height = major ? 5 : i % 5 === 0 ? 4 : 2;
     ink.fillStyle = major ? "#ecf6ff" : "#9eacc4";
     ink.fillRect(Math.round(x(mark)), 35 - height, major ? 2 : 1, height);
     if (!major) continue;
     ink.save();
-    ink.translate(x(mark), 21);
-    ink.scale(Math.cos((mark - position) * anglePerMark), 1);
+    ink.translate(x(mark), 28);
+    ink.scale(Math.cos((mark - position) * anglePerMark), 1.15);
     if (mark === Math.round(position)) ink.fillStyle = "#ffab5d";
     ink.fillText(String(indexOfMark(mark) + 1).padStart(2, "0"), 0, 0);
     ink.restore();
@@ -79,7 +78,7 @@ function drawDial() {
   ink.beginPath();
   ink.moveTo(r - 6, 0);
   ink.lineTo(r + 6, 0);
-  ink.lineTo(r, 7);
+  ink.lineTo(r, 6);
   ink.fill();
 }
 
@@ -107,7 +106,7 @@ function resizeWheel() {
   dialRadius = canvas.clientWidth / 2;
   canvas.width = Math.round(2 * dialRadius * scale);
   canvas.height = Math.round(canvas.clientHeight * scale);
-  ink.setTransform(scale, 0, 0, scale, 0, 0);
+  ink.setTransform(canvas.width / 512, 0, 0, canvas.height / 72, 0, 0);
   const visibleArc = wideWheel.matches ? 135 : 180;
   anglePerCard = visibleArc / cards.length;
   const pitch = cards[0].offsetWidth + 20;
@@ -267,4 +266,5 @@ resizeWheel();
 const wheelObserver = new ResizeObserver(resizeWheel);
 wheelObserver.observe(dial);
 wheelObserver.observe(track);
+if (document.fonts) document.fonts.ready.then(drawWheel);
 cards.forEach(card => wheelObserver.observe(card));
