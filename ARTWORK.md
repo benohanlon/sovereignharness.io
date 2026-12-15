@@ -34,3 +34,7 @@ The worked example at [benohanlon.md](https://benohanlon.md/#closing-artwork) us
 This section supersedes the earlier hero-caption/export notes above. The website eye and live Anton lettering share one SVG composition in source-image coordinates. Safe pupil centre is720,415 with an inset130-unit radius. Phone crop is410,221,620,388 (about1.6:1); tablet100,150,1250,580; desktop0,150,1774,580. Crops omit the horizontal texture seams in the original artwork while preserving all lettering. The original illustration remains unchanged.
 
 Open Graph and X now select `assets/sovereign-harness-painted-share-v2.jpg` (1200x630), exported from the matching `assets/sovereign-harness-painted-share-v2.svg`. It uses the same Anton lettering and pupil coordinates, and a seamless landscape crop. The previous share image remains historical. A new filename helps distinguish the release; sharing services can retain cached previews.
+
+## Star Command wrapper · 15 December 2026
+
+The profile-pack banner now uses the accepted painted retro space-age wrapper: monumental planet, coordinated scanning ships and compact crew beneath the red-orange title. Only the wrapper field changes. The existing card faces, sleeves, compatibility marks, copy and right-side pixels are preserved. The hero eye, angel, role gallery and their social previews are unchanged. The reusable master and complete download are maintained in [the card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). See artwork-verification.json for hashes and preservation bounds.

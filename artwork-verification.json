@@ -17,5 +17,20 @@
     }
   },
   "utility_images": "Substack settings guide remains an accurate interface image",
-  "artwork_method": "Built-in image generation style-transfer using original compositions plus approved Harry art reference; native icon palette/animation and share layout."
+  "artwork_method": "Built-in image generation style-transfer using original compositions plus approved Harry art reference; native icon palette/animation and share layout.",
+  "pack_cover": {
+    "date": "2026-12-15",
+    "revision": "08-retro-painted-bridge",
+    "master_sha256": "04ca3e4527879e481614f731b9c7713fcaa9c513b8b47e99566ce719ee8f0191",
+    "banner": "assets/star-command-build-your-ai-team.png",
+    "banner_sha256": "abbcfaa7f750afa0cadc8c5d30722cc7a79bc3b2dc1d8704797d569dceef35ae",
+    "protected_region": [
+      650,
+      0,
+      1800,
+      900
+    ],
+    "cards_copy_platform_marks": "pixel-identical to previous export",
+    "canonical_source": "benohanlon/ooda-harness/brand/agent-cards"
+  }
 }
