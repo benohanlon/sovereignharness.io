@@ -1,4 +1,4 @@
-document.querySelectorAll('.task').forEach(task=>{
+document.querySelectorAll('.task, .setup-prompt').forEach(task=>{
   const button=task.querySelector('button'), prompt=task.querySelector('.prompt')
   const status=task.querySelector('[role=status]')
   button.hidden=false
