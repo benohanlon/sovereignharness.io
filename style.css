@@ -82,8 +82,11 @@ main, footer {
   border: 1px solid var(--muted);
 }
 .eye-definitions { position: absolute; }
-.eye-scene { display: block; width: 100%; height: auto; }
-.pupil-lettering { font: 400 36px Anton, Impact, sans-serif; }
+.eye-scene { display: none; width: 100%; height: auto; }
+@media (width >= 1024px) { .eye-wide { display: block; } }
+@media (680px <= width < 1024px) { .eye-tablet { display: block; } }
+@media (400px <= width < 680px) { .eye-phone { display: block; } }
+@media (width < 400px) { .eye-small { display: block; } }
 .eye-description {
   position: absolute;
   width: 1px;
@@ -94,22 +97,7 @@ main, footer {
   clip-path: inset(50%);
   white-space: nowrap;
 }
-@media (max-width: 640px) {
-  .eye-description {
-    position: static;
-    width: auto;
-    height: auto;
-    margin: 0;
-    padding: 12px 16px 14px;
-    overflow: visible;
-    clip-path: none;
-    white-space: normal;
-    text-align: center;
-    color: #ffcf9d;
-    font: 400 clamp(18px, 4.8vw, 24px)/1.25 Anton, Impact, sans-serif;
-    text-wrap: balance;
-  }
-}
+
 
 .hero-copy {
   padding-block: clamp(24px, 4vw, 45px);

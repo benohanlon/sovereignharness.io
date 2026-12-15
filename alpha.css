@@ -46,7 +46,7 @@ summary:hover{text-decoration:underline}
   .tasks:has(details[open]){align-items:start}
   .tasks:has(.response:not(:empty)) .response{min-height:1.6em;margin-top:8px}
 }
-@media(max-width:640px){.pupil-lettering{display:none}}
+
 @media(max-width:900px){.task>p{min-height:6.4em}}
 @media(max-width:760px){
 .pair,.tasks{grid-template-columns:minmax(0,1fr);font-size:14px}
