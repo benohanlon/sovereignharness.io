@@ -570,12 +570,13 @@ footer a { white-space: nowrap; }
   .publication-icon picture { width: 32px; }
   .publication-nav {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     gap: 0 6px;
     padding-inline: 12px;
     font-size: 12px;
   }
-  .publication-nav a { justify-content: center; text-align: center; }
+  .publication-nav a { grid-column: span 4; justify-content: center; text-align: center; }
+  .publication-nav a:nth-child(n+4) { grid-column: span 3; }
   .profile-packs { --pack-face-width: min(88%, 340px); }
   .pack-card p { font-size: 13px; }
   .publication-footer a {
