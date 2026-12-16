@@ -19,12 +19,12 @@
   "utility_images": "Substack settings guide remains an accurate interface image",
   "artwork_method": "Built-in image generation style-transfer using original compositions plus approved Harry art reference; native icon palette/animation and share layout.",
   "pack_cover": {
-    "date": "2026-12-15",
-    "revision": "09-colour-integrated-bridge",
-    "master_sha256": "88e4069c28593b4d96baf19cd850073a42b9f19dfda9ca1541e767a501e2c347",
+    "date": "2026-12-16",
+    "revision": "2026-12-16-star-command-D-oswald",
+    "master_sha256": "f5622f9aeba43b3c394aee1c6ee55a2ee3895aa9f926d594af797c9c6a47ebd9",
     "banner": "assets/star-command-build-your-ai-team.png",
-    "banner_sha256": "abdab810b26908d77e79328f6f78edddab7a89b1bca889e105bd78a7033f7171",
-    "cards_copy_platform_marks": "Same embedded image sources and native wording; original geometry retained",
+    "banner_sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
+    "cards_copy_platform_marks": "Original sleeved cards and icons. Hermes leads with Oswald Light. The headline uses custom vector lettering.",
     "canonical_source": "benohanlon/ooda-harness/brand/agent-cards",
     "background": "#0b1029"
   },

@@ -46,3 +46,7 @@ Revision 09 strengthens violet shadows, cyan scanning light and coral paint whil
 ## Angel inscription · 15 December 2026
 
 The accepted phrase “The war is spiritual” is now centred on the figure’s vertical axis, across the lower robe below the hands and keyboard. It remains a semantic HTML figcaption, using the existing UnifrakturMaguntia font. Desktop: warm ivory (#e7ddc7), 24–36 px, 4% above the artwork’s lower edge. Mobile: 24 px, 3% above the lower edge in the existing 320 px portrait. A subtle navy shadow supports contrast. The existing responsive artwork files, crops, atmospheric fade, exact phrase and other images remain unchanged. `artwork-verification.json` records the responsive source hashes and placement.
+
+## Star Command · 16 December 2026
+
+Use the shared 1800 × 900 banner for the profile pack. The Hermes label uses Oswald Light alongside the wing. This is a compatibility illustration by Ben O’Hanlon. See [the font licence](assets/Oswald-OFL.txt). The eye remains the site share image.
