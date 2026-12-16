@@ -7,7 +7,7 @@ The active website artwork follows the approved painted role-card direction: ang
 | Use | File | Construction |
 | --- | --- | --- |
 | Hero eye | `assets/eye-painted-december.jpg` | 1774 × 887; painted reinterpretation of the original eye |
-| Closing angel | `assets/angel-rain-wide-v2.webp`, `assets/angel-rain-portrait-v2.webp` | 1774 × 887 desktop and 940 × 1674 portrait; original accepted artwork retained, with a live blackletter inscription |
+| Closing angel | `assets/angel-rain-wide-v2.webp`, `assets/angel-rain-portrait-v2.webp` | 1774 × 887 on narrow screens and 940 × 1674 in the desktop essay column; original accepted artwork retained, with a live blackletter inscription |
 | Open Graph / X sharing image | `assets/sovereign-harness-painted-share-v3.jpg` | 1200 × 630; same eye with the existing five-line caption |
 | Masthead animation | `assets/eye-painted-blink.gif` | Native eye icon, matching palette and blinking sequence |
 | Favicon | `icon.svg`, `favicon-blink.js` | Existing vector shape and timing, matching palette |
@@ -23,9 +23,9 @@ The built-in image-generation tool was used for the two illustration edits. Inpu
 
 **Angel prompt:** apply the same painted language while retaining the weathered winged stone angel, bowed head, carved robes, keyboard held diagonally across the chest, shoulder strap, hand placement and falling rain. Keep the vertical 9:16 composition with darker upper breathing room. Cyan edge light, indigo/violet shadows and coral/yellow highlights; the keyboard remains a keyboard and the angel remains carved stone. No generated text, logos or frames.
 
-## Verification and preservation
+## Verification and preservation of the original artwork pass
 
-The visible page wording is unchanged. Site structure, form/link destinations, gallery and reduced-motion behaviour are preserved; the CSS edits change colours only. The desktop and 390px mobile hero were inspected in a browser. The share image was inspected directly. The website retains its existing model/provider-independent role links and public alpha description.
+The original colour pass retained the page wording, destinations and gallery. The subsequent homepage revision pairs the angel with the essay and puts social links below it. The desktop and 390px mobile hero were inspected in a browser. The share image was inspected directly. The website retains its existing model/provider-independent role links and public alpha description.
 
 The worked example at [benohanlon.md](https://benohanlon.md/#closing-artwork) uses the approved Star Command foil-pack banner with **Open a free profile pack**, linking to [the pack gallery](https://sovereignharness.io/#profile-packs). Its career profile, prompt workflow and own book-based social preview are preserved.
 

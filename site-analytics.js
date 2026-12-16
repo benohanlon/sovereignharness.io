@@ -41,14 +41,13 @@
   const currentUrl = location.origin + location.pathname;
   const events = new Set([
     '$pageview', 'cyoa_starter_click', 'substack_signup_click',
-    'profile_pack_open', 'role_selected', 'prompt_copy', 'setup_prompt_copy',
+    'profile_pack_open', 'role_selected',
     'skills_pack_open', 'hermes_marketplace_click', 'github_contribute_click',
-    'newsletter_click', 'github_click'
+    'newsletter_click', 'essay_click', 'github_click'
   ]);
 
   // Only the fixed public labels below can be attached to an event.
   const roles = new Set(['harry','blake','baldwin','bateson','odysseus','faceless-man']);
-  const tasks = new Set(['work','clients','funding']);
   function capture(event, key) {
     if (!events.has(event)) return;
     try {
@@ -68,7 +67,6 @@
         distinct_id: distinctId,
         properties: {
           ...(event === 'role_selected' && roles.has(key) ? {role: key} : {}),
-          ...(event === 'prompt_copy' && tasks.has(key) ? {task: key} : {}),
           $current_url: currentUrl,
           $host: location.hostname,
           $pathname: location.pathname,
