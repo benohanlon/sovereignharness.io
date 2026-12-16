@@ -20,9 +20,9 @@ Open Graph and X social-card metadata use assets/sovereign-harness-painted-share
 
 See [LICENSE](LICENSE) for the files covered by MIT and the scope of the grant.
 
-## Card artwork · 10 December 2026
+## Card artwork · 16 December 2026
 
-The six gallery PNGs use the approved v16 painted space illustrations from [the OODA card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). The v15 wording, frame geometry and colour families remain intact. The gallery interaction and eye/social-preview artwork are unchanged.
+The six gallery PNGs use the v17 sleeved fronts from the [OODA card brand kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards). The profile pack uses the silver foil banner. The [painted eye](assets/sovereign-harness-painted-share-v3.jpg) remains the site’s social preview.
 
 The December painted direction now also covers the hero eye, closing angel, masthead animation and favicon. Page wording, layout and interactions are preserved. Original subjects remain recognisable; earlier artwork is retained as history.
 

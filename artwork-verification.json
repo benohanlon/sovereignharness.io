@@ -3,7 +3,8 @@
   "visible_copy_preserved": true,
   "hero": "assets/eye-painted-december.jpg",
   "closing": "assets/angel-rain-wide-v2.webp",
-  "share": "assets/sovereign-harness-painted-share.jpg",
+  "share": "assets/sovereign-harness-painted-share-v3.jpg",
+  "share_sha256": "ba7d25c6cf484875bfb6c250992ca9e8bd025d33c89e9e1ec2f311c8ea09458d",
   "cards": {
     "edition": "2026-12-v17-sleeved",
     "source": "benohanlon/ooda-harness/brand/agent-cards",

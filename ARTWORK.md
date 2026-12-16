@@ -8,10 +8,10 @@ The active website artwork follows the approved painted role-card direction: ang
 | --- | --- | --- |
 | Hero eye | `assets/eye-painted-december.jpg` | 1774 × 887; painted reinterpretation of the original eye |
 | Closing angel | `assets/angel-rain-wide-v2.webp`, `assets/angel-rain-portrait-v2.webp` | 1774 × 887 desktop and 940 × 1674 portrait; original accepted artwork retained, with a live blackletter inscription |
-| Open Graph / X sharing image | `assets/sovereign-harness-painted-share.jpg` | 1200 × 630; same eye with the existing five-line caption |
+| Open Graph / X sharing image | `assets/sovereign-harness-painted-share-v3.jpg` | 1200 × 630; same eye with the existing five-line caption |
 | Masthead animation | `assets/eye-painted-blink.gif` | Native eye icon, matching palette and blinking sequence |
 | Favicon | `icon.svg`, `favicon-blink.js` | Existing vector shape and timing, matching palette |
-| Role gallery | Six `assets/*-front.png` files | Approved v16 painted card exports from OODA Harness |
+| Role gallery | Six `assets/*-front.png` files | Approved v17 sleeved card exports from OODA Harness |
 
 The Substack settings guide remains an accurate interface demonstration. Earlier artwork files are retained as historical sources and are no longer selected by the page. Social services may cache earlier previews; the new metadata uses a new image filename.
 
@@ -33,7 +33,7 @@ The worked example at [benohanlon.md](https://benohanlon.md/#closing-artwork) us
 
 This section supersedes the earlier hero-caption/export notes above. The website eye and live Anton lettering share one SVG composition in source-image coordinates. Safe pupil centre is720,415 with an inset130-unit radius. Phone crop is410,221,620,388 (about1.6:1); tablet100,150,1250,580; desktop0,150,1774,580. Crops omit the horizontal texture seams in the original artwork while preserving all lettering. The original illustration remains unchanged.
 
-Open Graph and X now select `assets/sovereign-harness-painted-share-v2.jpg` (1200x630), exported from the matching `assets/sovereign-harness-painted-share-v2.svg`. It uses the same Anton lettering and pupil coordinates, and a seamless landscape crop. The previous share image remains historical. A new filename helps distinguish the release; sharing services can retain cached previews.
+The 11 December release used `assets/sovereign-harness-painted-share-v2.jpg` (1200x630), exported from the matching `assets/sovereign-harness-painted-share-v2.svg`. It uses the same Anton lettering and pupil coordinates, and a seamless landscape crop. The previous share image remains historical. A new filename helps distinguish the release; sharing services can retain cached previews.
 
 ## Star Command wrapper · 15 December 2026
 
@@ -49,4 +49,4 @@ The accepted phrase “The war is spiritual” is now centred on the figure’s 
 
 ## Star Command · 16 December 2026
 
-Use the shared 1800 × 900 banner for the profile pack. The Hermes label uses Oswald Light alongside the wing. This is a compatibility illustration by Ben O’Hanlon. See [the font licence](assets/Oswald-OFL.txt). The eye remains the site share image.
+Use the shared 1800 × 900 banner for the profile pack. The Hermes label uses Oswald Light alongside the wing. This is a compatibility illustration by Ben O’Hanlon. See [the font licence](assets/Oswald-OFL.txt). Open Graph and X use the [painted eye](assets/sovereign-harness-painted-share-v3.jpg). The pack matches the silver foil, metallic blue lettering and flat red Star Command title in the [December card kit](https://github.com/benohanlon/ooda-harness/tree/main/brand/agent-cards).
