@@ -20,10 +20,10 @@
   "artwork_method": "Built-in image generation style-transfer using original compositions plus approved Harry art reference; native icon palette/animation and share layout.",
   "pack_cover": {
     "date": "2026-12-16",
-    "revision": "2026-12-16-star-command-ice-blue",
-    "master_sha256": "f5622f9aeba43b3c394aee1c6ee55a2ee3895aa9f926d594af797c9c6a47ebd9",
+    "revision": "2026-12-16-star-command-silver-seals",
+    "master_sha256": "372c7ab6e6717f074ea70939e438b1e869d91295fd5f06fda4fc2f816cc08954",
     "banner": "assets/star-command-build-your-ai-team.png",
-    "banner_sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
+    "banner_sha256": "728de015f94583601f4d49119b4dbcf557f54ccf6a66e9b126821645cb4362ca",
     "cards_copy_platform_marks": "Original sleeved cards and icons. Hermes leads with Oswald Light. The headline uses custom vector lettering.",
     "canonical_source": "benohanlon/ooda-harness/brand/agent-cards",
     "background": "#0b1029"
