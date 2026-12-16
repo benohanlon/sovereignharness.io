@@ -6,6 +6,8 @@ const track = document.querySelector("#pack-track");
 const controls = document.querySelector(".pack-controls");
 const dial = controls.querySelector(".pack-dial");
 const cards = [...track.children];
+const benefit = document.querySelector("#role-cards .benefit");
+let featured = -1;
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wideWheel = matchMedia("(min-width: 1100px)");
 const canvas = dial.querySelector("canvas");
@@ -85,6 +87,13 @@ function drawDial() {
 // Recycle faces at the far edges of the visible arc.
 function drawWheel() {
   drawDial();
+  // The title follows the closest card, including during a drag.
+  const nearest = indexOfMark(Math.round(position));
+  if (benefit && nearest !== featured) {
+    if (featured >= 0) benefit.children[featured].hidden = true;
+    benefit.children[nearest].hidden = false;
+    featured = nearest;
+  }
   if (Number.isInteger(position)) {
     const index = indexOfMark(position);
     const label = `Profile ${index + 1} of ${cards.length}. ${cards[index].querySelector("h3").textContent}`;
@@ -261,6 +270,7 @@ track.addEventListener("keydown", event => {
 });
 
 track.classList.add("is-wheel");
+if (benefit) benefit.hidden = false;
 controls.hidden = false;
 resizeWheel();
 const wheelObserver = new ResizeObserver(resizeWheel);

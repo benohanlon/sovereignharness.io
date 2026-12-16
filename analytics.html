@@ -8,13 +8,14 @@
     body { font: 1rem/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; }
     label, input { cursor: pointer; }
   </style>
-  <script defer src="./site-analytics.js?v=preferences"></script>
+  <script defer src="./site-analytics.js?v=alpha-20261216-2"></script>
 </head>
 <body>
   <main>
     <p><a href="./">Back to the homepage</a></p>
     <h1>Website analytics</h1>
     <p>Ben O’Hanlon uses PostHog EU to count page loads and selected actions so he can see which parts of the site people use. Events include the page address without query strings or fragments, the action and a random ID that resets on each page load.</p>
+    <p>Actions include opening a profile pack, following a role or resource link, and successfully copying a prompt. A role link can include the public card name. A starter prompt can include its category (work, clients or funding).</p>
     <p>Analytics use no cookies, record no sessions and send no prompt text or clipboard contents. PostHog receives the event requests and is configured to anonymise IP addresses.</p>
     <label><input id="analytics-opt-out" type="checkbox"> Turn off analytics on this site in this browser</label>
     <p id="analytics-preference-status" role="status" aria-live="polite"></p>
