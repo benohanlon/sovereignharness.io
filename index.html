@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b1029">
 <link rel="canonical" href="https://sovereignharness.io/">
 <link rel="icon" href="icon.svg?v=painted-december" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=reader-20261216">
+<link rel="stylesheet" href="style.css?v=reader-20261216-3">
 <meta property="og:title" content="Sovereign Harness — Own your intelligence">
 <meta property="og:description" content="Build an AI team to find work, win clients and attract funding. Try free profiles and skills, choose your models and keep control of what your team learns.">
 <meta property="og:type" content="website">
@@ -24,9 +24,9 @@
 <meta name="twitter:description" content="Build an AI team to find work, win clients and attract funding. Try free profiles and skills, choose your models and keep control of what your team learns.">
 <meta name="twitter:image" content="https://sovereignharness.io/assets/sovereign-harness-painted-share-v3.jpg">
 <meta name="twitter:image:alt" content="A vividly painted cyan and violet eye with warm gold text reading ‘There’s something in you that the world needs’.">
-<link rel="stylesheet" href="alpha.css?v=reader-20261216">
-  <script defer src="briefs.js?v=reader-20261216"></script>
-  <script defer src="./site-analytics.js?v=reader-20261216" data-host="https://eu.i.posthog.com" data-project-token="phc_rDC3J9fGyjyBHxvzpJYHQipPFVGa6qtL6Fc8bPKdzdQQ"></script>
+<link rel="stylesheet" href="alpha.css?v=reader-20261216-3">
+  <script defer src="briefs.js?v=reader-20261216-3"></script>
+  <script defer src="./site-analytics.js?v=reader-20261216-3" data-host="https://eu.i.posthog.com" data-project-token="phc_rDC3J9fGyjyBHxvzpJYHQipPFVGa6qtL6Fc8bPKdzdQQ"></script>
 </head>
 <body>
 <header class="site-header" id="page-top">
@@ -42,8 +42,8 @@
   </div>
 </header>
 <main>
-<section class="hero" id="top" aria-labelledby="hero-title">
-  <figure class="eye-banner">
+
+<figure id="top" class="eye-banner">
     <svg class="eye-definitions" width="0" height="0" aria-hidden="true" focusable="false">
       <defs>
         <g id="eye-composition">
@@ -58,27 +58,15 @@
     <svg class="eye-scene eye-small" viewBox="316 148 808 590" aria-hidden="true" focusable="false"><use href="#eye-composition"/></svg>
     <figcaption class="eye-description">There’s something in you that the world needs</figcaption>
   </figure>
-  <div class="hero-copy" id="about">
-    <h1 id="hero-title">own your intelligence</h1>
-    <p class="summary">Sovereign Harness is a personal operating system for working with AI. <span>Build a team to find work, win clients and attract funding.</span></p>
-    <dl class="principles" id="stack">
-      <div><dt>Choice</dt><dd>Switch between models and providers.</dd></div>
-      <div><dt>Continuity</dt><dd>Build on what your team has already learnt.</dd></div>
-      <div><dt>Agency</dt><dd>Keep your freedom of action when someone else changes the rules.</dd></div>
-    </dl>
-    <a class="journey" href="#profile-packs">Explore the harness ↓</a>
-  </div>
-</section>
-<div id="start-here"></div>
 <section class="profile-packs" id="profile-packs" aria-labelledby="packs-title">
-  <div class="pair pack-intro">
-    <div><h2 id="packs-title">Hire your AI team</h2>
-    <p>Harry looks for work before a vacancy appears. Blake finds prospective clients and funding. Baldwin keeps track of who owes you an answer.</p>
-      <p>Each card opens a free role profile on GitHub. Share the profile with your AI and tell it what you want to achieve.</p>
-      <a class="subscribe-cta" href="#role-cards" data-site-event="profile_pack_open">Explore all six profiles ↓</a>
-    </div>
-    <a href="#role-cards" data-site-event="profile_pack_open"><img width="1800" height="900" src="assets/star-command-build-your-ai-team.png?v=team-silver-20261216" alt="Open a free Star Command profile pack and build your AI team. Recruiter, business development and chief of staff cards. Works with Hermes, ChatGPT, Claude and Gemini."></a>
+  <div class="lead" id="start-here">
+    <h1 id="packs-title">Hire your <br>AI team</h1>
+    <p>Find work, win clients and attract funding.</p>
   </div>
+  <a class="offer" href="#role-cards" data-site-event="profile_pack_open">
+    <div class="wrapper"><img src="assets/star-command-build-your-ai-team.png" alt="Star Command foil pack"></div>
+    <div><strong>Free pack · Six roles</strong><p>Choose a card and share its profile with your AI.</p></div>
+  </a>
   <div id="role-cards">
     <div id="assignments" class="legacy-links">Examples on GitHub <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company">Find work ↗</a> <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md#win-clients">Win clients ↗</a> <a href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md#find-funding">Find funding ↗</a></div>
     <div class="benefit" aria-hidden="true" hidden>
@@ -95,42 +83,42 @@
         <h3>Work the hidden job market</h3>
         <a data-site-event="role_selected" data-role="harry" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md" aria-label="Open Harry Da Souza’s client-led recruiter profile on GitHub"><img src="assets/harry-front.png?v=sleeve-17" alt="HARRY — RECRUITER. Understand the problems they want to solve. Connect the work to outcomes that matter." width="1500" height="2100" loading="lazy"></a>
         <p class="pack-description">Spot a need before a job is advertised and find a way into the conversation.</p>
-        <p class="pack-action"><a data-site-event="role_selected" data-role="harry" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md">Get this profile on GitHub</a></p>
+        <p class="pack-action"><a data-site-event="role_selected" data-role="harry" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md">Get profile on GitHub ↗</a></p>
       </li>
 
       <li class="pack-card">
         <h3>Win clients and find funding</h3>
         <a data-site-event="role_selected" data-role="blake" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md" aria-label="Open Blake’s business development profile on GitHub"><img src="assets/blake-front.png?v=sleeve-17" alt="BLAKE — BUSINESS DEVELOPMENT. Winners put up the numbers. Relational capital." width="1500" height="2100" loading="lazy"></a>
         <p class="pack-description">Shape a pitch for a prospective client or check whether a grant fits your project.</p>
-        <p class="pack-action"><a data-site-event="role_selected" data-role="blake" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md">Get this profile on GitHub</a></p>
+        <p class="pack-action"><a data-site-event="role_selected" data-role="blake" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md">Get profile on GitHub ↗</a></p>
       </li>
 
       <li class="pack-card">
         <h3>Maximise freedom of action</h3>
         <a data-site-event="role_selected" data-role="baldwin" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md" aria-label="Open Baldwin’s chief of staff profile on GitHub"><img src="assets/baldwin-front.png?v=sleeve-17" alt="BALDWIN — CHIEF OF STAFF. Metacognition. Agentic team &amp; fleet management." width="1500" height="2100" loading="lazy"></a>
         <p class="pack-description">See who owns what, where work has stalled and which decisions need your judgement.</p>
-        <p class="pack-action"><a data-site-event="role_selected" data-role="baldwin" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md">Get this profile on GitHub</a></p>
+        <p class="pack-action"><a data-site-event="role_selected" data-role="baldwin" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md">Get profile on GitHub ↗</a></p>
       </li>
 
       <li class="pack-card">
         <h3>Operate inside decision cycles</h3>
         <a data-site-event="role_selected" data-role="bateson" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md" aria-label="Open Bateson’s research lead profile on GitHub"><img src="assets/bateson-front.png?v=sleeve-17" alt="BATESON — RESEARCH LEAD. Theory of mind &amp; world modelling. Operating inside decision cycles." width="1500" height="2100" loading="lazy"></a>
         <p class="pack-description">Understand what matters to people, how they see the world and when you can influence a decision.</p>
-        <p class="pack-action"><a data-site-event="role_selected" data-role="bateson" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md">Get this profile on GitHub</a></p>
+        <p class="pack-action"><a data-site-event="role_selected" data-role="bateson" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md">Get profile on GitHub ↗</a></p>
       </li>
 
       <li class="pack-card">
         <h3>Build tools, not rules</h3>
         <a data-site-event="role_selected" data-role="odysseus" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md" aria-label="Open Odysseus’s harness engineering profile on GitHub"><img src="assets/odysseus-front.png?v=sleeve-17" alt="ODYSSEUS — HARNESS ENGINEERING. Maximising freedom of action. Protect the means of cognition." width="1500" height="2100" loading="lazy"></a>
         <p class="pack-description">Turn repeated steps into tools your team can run. Keep the judgement calls in your hands.</p>
-        <p class="pack-action"><a data-site-event="role_selected" data-role="odysseus" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md">Get this profile on GitHub</a></p>
+        <p class="pack-action"><a data-site-event="role_selected" data-role="odysseus" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md">Get profile on GitHub ↗</a></p>
       </li>
 
       <li class="pack-card">
         <h3>Maximise client success</h3>
         <a data-site-event="role_selected" data-role="faceless-man" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md" aria-label="Open Faceless Man’s client account lead profile on GitHub"><img src="assets/faceless-man-front.png?v=sleeve-17" alt="FACELESS MAN — CLIENT ACCOUNT LEAD. VALAR DOHAERIS. Numbers before strategy. Interface for impact." width="1500" height="2100" loading="lazy"></a>
         <p class="pack-description">Agree what success looks like with each client and track progress against it.</p>
-        <p class="pack-action"><a data-site-event="role_selected" data-role="faceless-man" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md">Get this profile on GitHub</a></p>
+        <p class="pack-action"><a data-site-event="role_selected" data-role="faceless-man" href="https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md">Get profile on GitHub ↗</a></p>
       </li>
     </ul>
   </div>
@@ -144,39 +132,52 @@
 </section>
 <section class="chapter pair kit" id="profile-md" aria-labelledby="kit-title">
   <a data-site-event="cyoa_starter_click" href="https://hiddenjobs.ai/profile-md/"><img width="1536" height="1024" loading="lazy" src="assets/profile-kit-parcel-desk.png" alt="Open the self-assembly kit for your own Choose Your Own Adventure profile."></a>
-  <div><h2 id="kit-title">Give your prospects a profile of you</h2>
-  <p class="question">Your team can find prospective employers, clients and funders. How easily can they explore your work?</p>
-  <p>You choose what comes first in your CV or pitch deck. With <strong>profile.md</strong>, readers can ask their own AI a question and go straight to the work that answers it.</p>
-  <p>Use the free kit to build a public profile from your CV and one work sample. Check the facts before you share it.</p>
-    <p><a href="https://benohanlon.md/">Explore Ben’s profile ↗</a></p>
-  <div class="actions"><a class="subscribe-cta" data-site-event="cyoa_starter_click" href="https://hiddenjobs.ai/profile-md/#make-yours">Create your own profile.md</a>
-  <a data-site-event="hermes_marketplace_click" href="https://hermesagent.com/marketplace/cyoa-profile"><img width="214" height="44" src="assets/hermes-214x44-2x.png" alt="CYOA Profile skill available on Hermes Marketplace"></a></div>
+  <div class="kit-copy">
+    <h2 id="kit-title">Give your prospects a profile of you</h2>
+    <p class="question">Your team can find prospective employers, clients and funders. How easy is it for them to discover you?</p>
+    <p>With a CV or pitch deck, you decide what comes first. With <strong>profile.md</strong>, they can ask their own AI a question and go straight to the evidence that matters to them.</p>
+    <p>Build yours from a CV and one work sample.</p>
+    <div class="actions"><a class="subscribe-cta" data-site-event="cyoa_starter_click" href="https://hiddenjobs.ai/profile-md/#make-yours">Create your own profile.md ↗</a><a href="https://benohanlon.md/">Explore Ben’s example ↗</a></div>
   </div>
 </section>
 <section class="chapter pair toolkit" id="skills" aria-labelledby="skills-title">
   <div>
     <h2 id="skills-title">Expand your toolkit</h2>
     <p class="question">A role profile defines the job.<br>A skill shows your AI how to do it.</p>
-    <p>Choose a skill from <strong>SKILLS.md</strong> and install it in a compatible harness. Use it yourself or ask your team to run it.</p>
-    <a class="subscribe-cta" data-site-event="skills_pack_open" href="https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md">Browse the free skills ↗</a>
-    <div id="setup"><span id="setup-title"><a id="explore" href="https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md">Set up Sovereign Harness ↗</a></span>
-      <a class="setup-source" href="https://github.com/benohanlon/ooda-harness/blob/44d907bd9036913d2fb19f048ee04c338af2e31e/docs/bootstrap.md">Installation instructions for your AI ↗</a>
-    </div>
+
+    <a class="subscribe-cta" data-site-event="skills_pack_open" href="https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md">Explore SKILLS.md ↗</a>
+
     <a class="legacy-links" id="freedom" href="https://github.com/benohanlon/ooda-harness/blob/main/docs/pilot-handbook.md">Read the Pilot Handbook ↗</a>
   </div>
   <ul class="methods" aria-label="Five skills in the pack">
-    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/gauntlet/SKILL.md">Gauntlet ↗</a><p>Check your work against the brief and feedback</p></li>
-    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/writing-and-editing/SKILL.md">Writing and Editing ↗</a><p>Refine your writing while preserving your voice</p></li>
-    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/ask-maester/SKILL.md">Ask Maester ↗</a><p>Draw on your personal knowledge library</p></li>
-    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/community-research/SKILL.md">Community Research ↗</a><p>See how others have tackled a problem</p></li>
-    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/prescient/SKILL.md">PRESCIENT ↗</a><p>Test a claim against what people are building and using</p></li>
+    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/gauntlet/SKILL.md"><span>Gauntlet</span><small>Check your work against the brief and feedback</small><i aria-hidden="true">↗</i></a></li>
+    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/writing-and-editing/SKILL.md"><span>Writing and Editing</span><small>Refine your writing while preserving your voice</small><i aria-hidden="true">↗</i></a></li>
+    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/ask-maester/SKILL.md"><span>Ask Maester</span><small>Draw on your personal knowledge library</small><i aria-hidden="true">↗</i></a></li>
+    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/community-research/SKILL.md"><span>Community Research</span><small>See how others have tackled a problem</small><i aria-hidden="true">↗</i></a></li>
+    <li><a href="https://github.com/benohanlon/ooda-harness/blob/main/skills/prescient/SKILL.md"><span>PRESCIENT</span><small>Test a claim against what people are building and using</small><i aria-hidden="true">↗</i></a></li>
   </ul>
+</section>
+<section class="ownership" id="about" aria-labelledby="hero-title">
+  <div>
+    <h2 id="hero-title">own your<br>intelligence</h2>
+    <p>Sovereign Harness keeps your team’s methods, decisions and working memory in files you control.</p>
+  </div>
+  <div class="ownership-detail">
+    <dl id="stack">
+      <div><dt>Choice</dt><dd>Switch between models and providers.</dd></div>
+      <div><dt>Continuity</dt><dd>Build on what your team has already learnt.</dd></div>
+      <div><dt>Agency</dt><dd>Keep your freedom of action when someone else changes the rules.</dd></div>
+    </dl>
+    <div id="setup"><span id="setup-title"><a id="explore" href="https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md">Set up Sovereign Harness ↗</a></span>
+      <a class="setup-source" href="https://github.com/benohanlon/ooda-harness/blob/44d907bd9036913d2fb19f048ee04c338af2e31e/docs/bootstrap.md">Installation instructions for your AI ↗</a>
+    </div>
+    </div>
 </section>
 <section class="chapter essay" id="collective" aria-labelledby="collective-title">
   <div class="essay-copy">
     <p class="byline">The Ecosystem Operator · October 2026</p>
     <h2 id="collective-title">Inside my OODA</h2>
-    <p>See the original design for Sovereign Harness, eight ways I use it and how to give your AI a long-term memory.</p>
+    <p>The original plans for Sovereign Harness, eight ways I use it and how I gave my AI a long-term memory.</p>
     <a href="https://ecosystemoperator.substack.com/p/inside-my-ooda-a-bespoke-ai-harness" data-site-event="essay_click">Read the essay on Substack ↗</a>
   </div>
   <figure id="closing-artwork">
@@ -189,16 +190,16 @@
 </section>
 </main>
 <footer id="updates">
-  <a class="author" href="https://benohanlon.md/">Ben O’Hanlon ↗</a>
+  <span>© Ben O’Hanlon</span>
   <nav aria-label="Social and project links">
     <a href="https://x.com/benohanlon">X</a>
     <a href="https://www.linkedin.com/in/memetics/">LinkedIn</a>
-    <a data-site-event="github_click" href="https://github.com/benohanlon/ooda-harness">GitHub</a>
+
     <a data-site-event="substack_signup_click" href="https://ecosystemoperator.substack.com/subscribe">Subscribe free ↗</a>
     <a href="./analytics.html">Analytics and privacy</a>
   </nav>
 </footer>
-<script src="profile-packs.js?v=ice-17" defer></script>
+<script src="profile-packs.js?v=reader-20261216-3" defer></script>
 <script src="favicon-blink.js?v=painted-december" defer></script>
 </body>
 </html>

@@ -106,6 +106,7 @@ function drawWheel() {
     const angle = offset * anglePerCard;
     card.style.setProperty("--card-angle", `${angle}deg`);
     card.style.setProperty("--card-light", 1 - Math.abs(angle) / 240);
+    card.classList.toggle("is-current", index === nearest);
     card.style.zIndex = String(Math.round(90 - Math.abs(angle)));
   });
 }
