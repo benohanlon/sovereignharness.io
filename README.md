@@ -2,6 +2,8 @@
 
 # sovereignharness.io
 
+[Read the site in Markdown](https://sovereignharness.io/index.md). When editing the homepage, update [index.md](index.md) alongside it. Run `node check-markdown.mjs` to check discovery, the featured roles and skills, and the setup links.
+
 [Try Sovereign Harness](https://sovereignharness.io/) · [Pilot Handbook](https://github.com/benohanlon/ooda-harness/blob/main/docs/pilot-handbook.md) · [Newsletter](https://ecosystemoperator.substack.com/)
 
 The public alpha is a static GitHub Pages site served from the main branch root. Visitors can [explore six free role profiles](https://sovereignharness.io/#profile-packs), [create their own profile.md](https://hiddenjobs.ai/profile-md/#make-yours) or [browse reusable skills](https://sovereignharness.io/#skills). The [Own your intelligence section](https://sovereignharness.io/#about) links to the setup guide. The earlier #assignments link opens the three GitHub prompt links with the gallery. The role files own the prompts. Direct links to #setup also surface the approved installation instructions for an AI. Keep the bootstrap revision aligned with the accepted release. Direct links to #freedom lead to the Pilot Handbook.
